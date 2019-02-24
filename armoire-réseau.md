@@ -128,8 +128,9 @@ On aperçoit également une gaine supplémentaire installée pour la jarretière
 
 On aperçoit notamment:
 * l'arrivée des cables réseaux de la buanderie et qui repartent vers les gaines alimentant différentees pièces de la maison)
-* le cable qui va jusqu'au port du compteur électrique pour le relevé temps réel de la consommation EDF
-* le cable qui est connecté à la prise téléphonique (DTI)
+* un cable splitté en deux: 
+    * deux brins vont au port du compteur électrique pour le relevé temps réel de la consommation EDF
+    * deux autres brins sont connectés à la prise téléphonique (DTI) (utile au temps révolu de l'ADSL).
 * la jarretière optique qui se connecte au point de terminaison optique installé par l'opérateur.
 
 ![le tableau électrique](reseau/cables_tableau_electrique.jpg)

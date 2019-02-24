@@ -111,6 +111,19 @@ Certains câbles supportent de hautes fréquences, permettant d'y faire passer l
 
 Et les mètres défilent vite ; j'en suis à 150 mètres de cable tirés dans la maison.
 
-# photo
+# photos
 
+L'armoire réseau installée dans la buanderie
 ![vue générale de l'armoire réseau](reseau/armoire_reseau_vue_generale.jpg)
+
+Le départ des cables ethernet de l'armoire réseau vers le vide sanitaire.
+On aperçoit également une gaine supplémentaire installée pour la jarretière fibre.
+![depart cables ethernet](reseau/depart_cables_vers_vide_sanitaire.jpg)
+
+Le tableau électrique. On aperçoit notamment:
+* l'arrivée des cables réseaux de la buanderie et qui repartent vers les gaines alimentant différentees pièces de la maison)
+* le cable qui va jusqu'au port du compteur électrique pour le relevé temps réel de la consommation EDF
+* le cable qui est connecté à la prise téléphonique (DTI)
+* la jarretière optique qui se connecte au point de terminaison optique installé par l'opérateur.
+
+![le tableau électrique](reseau/cables_tableau_electrique.jpg)

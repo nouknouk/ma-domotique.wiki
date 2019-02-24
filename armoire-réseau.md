@@ -2,7 +2,9 @@
 
 C'est le point de départ de l'installation: il faut un endroit où sont __centralisés les équipements réseaux et multimédias 'techniques' de la maison__: box internet, switch, serveurs, etc... Le top est d'avoir une armoire réseau dédiée pour héberger tout ce petit monde.
 
-__L'emplacement__ est crucial et dépend fortement de la topologie de votre maison ; les critères principaux:
+# choisir l'emplacement
+
+L'emplacement est crucial et dépend fortement de la topologie de votre maison ; les critères principaux:
 * avoir une alimentation électrique
 * avoir la possibiltié de tirer une ligne jusqu'au point d'arrivée de la ligne téléphone / fibre.
 * avoir la possibilité de tirer des cables vers le tableau électrique de la maison, car:
@@ -12,7 +14,7 @@ __L'emplacement__ est crucial et dépend fortement de la topologie de votre mais
 * si possible le mettre dans un endroit pas trop sujet aux hautes températures en été.
 * si possible le mettre dans un endroit loin des espaces de vie pour que le bruit généré par les équipements ne soit pas un problème.
 
-Personellement, l'armoire réseau a trouvé sa place dans la buanderie. une grosse gaine technique qui passe dans le vide-sanitaire me permet de rejoindre le tableau électrique, la ligne fibre, et différents points de la maison pour cabler en ethernet.
+Personnellement, l'armoire réseau a trouvé sa place dans la buanderie. une grosse gaine technique qui passe dans le vide-sanitaire me permet de rejoindre le tableau électrique, la ligne fibre, et différents points de la maison pour cabler en ethernet.
 
 # le matériel
 

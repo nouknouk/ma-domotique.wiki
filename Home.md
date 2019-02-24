@@ -19,4 +19,4 @@ __c'est pourquoi je ne pourrai jamais assez vous mettre en garde vis à vis de t
 Je suis un profesionnel dans le domaine informatique, mais chacun son métier, je ne suis pas maçon, électricient ou expert en électronique. J'ai fait de mon mieux pour apprendre, comprendre et intégrer les bonnes pratiques de chaque corps de métier. Mais si malgré toute l'attention et la bonne volonté dont j'ai fait preuve lors de la réalisation de mes projets et leur documentation, certaines omissions, imprécisions voir erreurs s'y étaient glissées, __je ne pourrais être nullement tenu pour responsable d'un quelconque dommage, de quelque nature qu'il soit.
 
 
-# [Accéder au sommaire](sommaire)
+#~ [Accéder au sommaire](sommaire)

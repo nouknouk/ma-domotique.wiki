@@ -42,7 +42,7 @@ Personellement, l'armoire réseau a trouvé sa place dans la buanderie. une gros
 
 * le serveur NAS / à tout faire: un mini-PC Shuttle XH61V que j'avais déjà avant, qui tourne sous Debian
 
-* un vieil écran 19" de récup (gratuit) bien pratique quand on veut réinstaller quelque chose sans devoir déplacer un écran à côté de l'armoire (ou l'inverse)
+* un vieil écran 19" de récup bien pratique quand on veut réinstaller quelque chose sans devoir déplacer un écran à côté de l'armoire ... ou l'inverse (gratuit ou <10€ sur leboncoin)
 
 
 ## la box internet (Freebox Révolution)

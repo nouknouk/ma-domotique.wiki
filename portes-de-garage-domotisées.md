@@ -31,16 +31,23 @@
 
 - mesure temps-réel de la consommation de courant du moteur de la porte de garage via [un INA-219](https://learn.adafruit.com/adafruit-ina219-current-sensor-breakout?view=all)
 
- * on en déduit les temps de montée / descente successifs de la porte
- * on calcule le temps qu'il faut pour une montée / descente complète de la porte.
- * on peut donc en déduire à tout moment la position  de la porte :+1: 
- * ça fonctionne quand on actionne la porte via la domotique ou via le système d'origine.
- * ça s'installe en série sur l'alimentation du moteur de la porte.
+     * on en déduit les temps de montée / descente successifs de la porte
+     * on calcule le temps qu'il faut pour une montée / descente complète de la porte.
+     * on peut donc en déduire à tout moment la position  de la porte :+1: 
+     * ça fonctionne quand on actionne la porte via la domotique ou via le système d'origine.
+     * ça s'installe en série sur l'alimentation du moteur de la porte.
 
-- simulation de l'appui sur le bouton d'ouverture/fermeture de la porte via un relais
- * ça s'installe en parallèle au bouton existant
- * on prend un relais commandable en 3.3V, pour être en phase avec l'ESP-32
+- un relais permet de commander la porte en simulant l'appui sur le bouton d'ouverture/fermeture d'origine
+     * ça s'installe en parallèle au bouton existant (voir via un port dand le boitier de la porte, si dispo)
+     * on prend un relais commandable en 3.3V, pour être en phase avec l'ESP-32
 
+### liste de courses:
+
+* module ESP-32, version 'development board' avec prise micro-USB ; [4.60€ sur aliexpress](https://fr.aliexpress.com/item/ESP32-Development-Board-WiFi-Bluetooth-Ultra-Low-Power-Consumption-Dual-Core-ESP-32-ESP-32S-ESP32/32823822036.html)
+
+* composant INA-219, attention au courant maximum acceptable ; [1.34€ sur aliexpress](https://fr.aliexpress.com/item/INA219-DC-Alimentation-En-Courant-Capteur-Sfe-Module-Capteur-Module-I2C-interface-Pour-Arduino-DIY-DC/32896780985.html)
+
+* un relais __3.3V__ ; [1.17€ sur aliexpress](https://fr.aliexpress.com/item/1-pi-ces-1-Canal-3-V-Module-de-Relais-3-3-V-Faible-Niveau-Tir/32855219447.html)
 
 ### photos
 

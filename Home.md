@@ -1,1 +1,25 @@
-Welcome to the ma_domotique wiki!
+
+La documentation est en cours de rédaction ; les parties documentées présenteront un hyperlien dans le sommaire ci-dessous. 
+
+### Le coeur IT de la maison: le réseau informatique
+
+* câbler la maison avec du câble réseau
+* armoire réseau, box internet, switch, serveurs et autres petits trucs électroniques
+* les caméras
+
+### Les travaux pour rénover et domotiser la maison
+
+* cabler un neutre pour les modules domotiques des lumières
+* câbler une prise réseau dans une gaine existante.
+* motoriser des volets roulants
+
+### Le coeur de la domotique: serveur domotique, zwave, zigbee...
+
+* serveur domotique, clefs ZWave, Zigbee (Zigate)
+* Liste des périphériques zwave
+* téléinformation (consommation EDF)
+
+### Domotisations annexes et DIY.
+
+* domotisation de deux portes de garage
+* sirènes DIY, domotisées à base d'arduino.

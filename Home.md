@@ -1,4 +1,4 @@
-# ma_domotique
+# ma domotique
 
 Documentation sur mon installation domotique
 

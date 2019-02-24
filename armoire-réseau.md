@@ -113,14 +113,20 @@ Et les mètres défilent vite ; j'en suis à 150 mètres de cable tirés dans la
 
 # photos
 
-L'armoire réseau installée dans la buanderie
+### L'armoire réseau installée dans la buanderie
+On voit sur le côté l'écran d'appoint qui sert pour une réinstallation ou en case de souci tel que je n'arriverais pas à accéder à une machine depuis le réseau.
+
 ![vue générale de l'armoire réseau](reseau/armoire_reseau_vue_generale.jpg)
 
-Le départ des cables ethernet de l'armoire réseau vers le vide sanitaire.
+### Le départ des cables ethernet 
+Ils partent de l'armoire réseau (haut de la photo) vers le vide sanitaire (mur)
 On aperçoit également une gaine supplémentaire installée pour la jarretière fibre.
+
 ![depart cables ethernet](reseau/depart_cables_vers_vide_sanitaire.jpg)
 
-Le tableau électrique. On aperçoit notamment:
+### Le tableau électrique. 
+
+On aperçoit notamment:
 * l'arrivée des cables réseaux de la buanderie et qui repartent vers les gaines alimentant différentees pièces de la maison)
 * le cable qui va jusqu'au port du compteur électrique pour le relevé temps réel de la consommation EDF
 * le cable qui est connecté à la prise téléphonique (DTI)

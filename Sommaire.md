@@ -3,8 +3,8 @@ _Cette documentation est en cours de rédaction ; les parties documentées prés
 
 ### Le coeur IT de la maison: le réseau informatique
 
+* [armoire réseau, box internet, switch, serveurs et autres petits trucs](armoire-réseau)
 * câbler la maison avec du câble réseau
-* armoire réseau, box internet, switch, serveurs et autres petits trucs électroniques
 * les caméras
 
 ### Les travaux pour rénover et domotiser la maison

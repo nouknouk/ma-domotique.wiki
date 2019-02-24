@@ -21,5 +21,5 @@ _Cette documentation est en cours de rédaction ; les parties documentées prés
 
 ### Domotisations annexes et DIY.
 
-* [domotisation de deux portes de garage](garage/portes/index)
+* [domotisation de deux portes de garage](portes_garage)
 * sirènes DIY, domotisées à base d'arduino.

@@ -21,7 +21,7 @@
 - minimiser la consommation électrique du module domotique
 - minimiser les coûts de la solution (deux portes à domotiser
 
-### principe de la solution:
+# principe de la solution:
 
 - basé sur un micro-contrôleur ESP-32 (le [grand frère de l'ESP8266](https://fr.wikipedia.org/wiki/ESP8266), une sorte de super-arduino wifi+bluetooth)
 
@@ -41,7 +41,7 @@
      * ça s'installe en parallèle au bouton existant (voir via un port dand le boitier de la porte, si dispo)
      * on prend un relais commandable en 3.3V, pour être en phase avec l'ESP-32
 
-### liste de courses:
+# liste de courses:
 
 * module ESP-32, version 'development board' avec prise micro-USB ; [4.60€ sur aliexpress](https://fr.aliexpress.com/item/ESP32-Development-Board-WiFi-Bluetooth-Ultra-Low-Power-Consumption-Dual-Core-ESP-32-ESP-32S-ESP32/32823822036.html)
 
@@ -49,7 +49,7 @@
 
 * un relais __3.3V__ ; [1.17€ sur aliexpress](https://fr.aliexpress.com/item/1-pi-ces-1-Canal-3-V-Module-de-Relais-3-3-V-Faible-Niveau-Tir/32855219447.html)
 
-### photos
+# photos
 
 #### vue générale:
 

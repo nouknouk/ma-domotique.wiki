@@ -46,9 +46,9 @@
 
 #### vue générale:
 
-![vue générale de l'installation sur une porte](diy/portes_garage/porte_garage_vue_generale.jpg)
+![vue générale de l'installation sur une porte](https://raw.githubusercontent.com/wiki/nouknouk/ma_domotique/diy/portes_garage/porte_garage_vue_generale.jpg)
 
 #### vue de l'électronique:
 
-![contenu du boitier de domotisation: esp-32, ina219, relais](diy/portes_garage/porte_garage_boitier_electronique.jpg)
+![contenu du boitier de domotisation: esp-32, ina219, relais](https://raw.githubusercontent.com/wiki/nouknouk/ma_domotique/diy/portes_garage/porte_garage_boitier_electronique.jpg)
 

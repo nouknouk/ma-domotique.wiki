@@ -10,6 +10,7 @@ Les lampes Hue (Philips), par exemple, fonctionnent en réalité avec du Zigbee;
 Au mieux, cette adaptation (qu'on qualifiera de 'propriétaire') permet ç ces marques de proposer une valeur ajoutée au protocole d'origine ; au pire (et trop souvent) c'est le meilleur moyen d'enfermer l'utilisateur dans leur marque/écosystème en rendant leur protocole incompatible avec les protocoles concurrents:
 
 > "vous avez acheté des volets avec une télécommande sans fil Somfy IO ?"
+> 
 > "Ah désolé ma bonne dame, pour automatiser leur ouverture, vous n'aurez pas d'autre choix 
 > que d'acheter la centrale Somy IO valant plusieurs centaines d'euros. 
 > Les autres solutions, concurrentes, moins chères et/ou plus adaptées à vos besoins ne seront pas compatibles."

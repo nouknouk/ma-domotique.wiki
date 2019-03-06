@@ -12,6 +12,19 @@ Si on décide de s'équiper avec une solution spécifique à une marque / un éq
 
 Tout comme la WiFi Alliance, la ZWave Alliance est un consortium. Elle est composée de plus de 300 sociétés qui s'accordent sur l'évolution du protocole et la standardisation des équipements mis à disposition sur le marché.
 
+#### des communications directes entre équipements
+
+Deux équipements doivent pouvoir communiquer directement ensembles, cela évite d'avoir un élement centralisateur dans son système domotique qui devient alors critique, car son dysfonctionnement entraîne l'indisponibilité de l'ensemble du système.
+Par exemple: si j'ai un volet commandé par un bouton, je veux que quoi qu'il arrive ces équipements continuent de fonctionner ensembles, même si ma 'box domotique' est tombée en rade entre temps.
+
+Plusieurs protocoles ont cette possibilité technique (typiquement le Zigbee et le ZWave) ; mais seul le ZWave et sa normalisation de tous les équipements mis sur le marché garantit que deux équipements - même de marques différentes - seront interopérables et pourront dialoguer en direct.
+
+#### le choix, la diversité
+
+Le protocole adopté doit proposer une palette aussi large que possible d'équipements compatibles. Avoir plusieurs références de boutons, actionneurs, capteurs, etc... est un réel atout afin de pouvoir faire son choix en fonction de ses besoins.
+
+Le fait que ZWave soit multi-marque permet d'avoir une gamme d'équipements plus étoffée que si une seule marque proposait des équipements compatibles.
+
 #### des ressources open-source disponibles
 
 Le meilleur moyen de garantir la pérénité d'une solution technologique est d'avoir des briques open-source disponibles pour celle-ci ; cela garantit qu'on aura toujours une solution pour continuer à utiliser notre installation existante et l'intégrer dans une installation plus large.

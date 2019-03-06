@@ -34,3 +34,35 @@ Les __protocoles sans fil__ qui sont dédiés à l'usage domotique sont (de plus
 
 On pourrait se dire que des réseaux sans fil, on en a déjà à la maison: le WiFi et le Bluetooth sont désormais présent dans chaque foyer ; pourquoi donc devrait-on s'embêter à mettre en place un nouveau réseau sans fil, avec un nouveau protocole, incompatible avec ceux déjà existants ?
 
+En bref: les besoins sont différents.
+
+Les protocoles comme le Bluetooth et le WiFi ont été conçus avant tout pour le monde de l'informatique, où le besoin principal concerne la transmission de données, avec des besoins forts en terme de débit, de latence, etc...
+
+Les équipements domotiques ont des besoins différents: avoir un gros débit est inutile, car les données transmises se résument souvent à une valeur, un ordre simple, etc... Par contre, d'autres besoins spécifiques sont prédominants:
+
+#### une faible consommation en énergie
+
+La plupart des capteurs (mais aussi quelques actionneurs) doivent pouvoir être installés dans des endroits où aucune source d'énergie n'est disponible: dans le cadre d'une installation dans une maison existante, il serait in-envisageable de devoir percer un mur et tirer une nouvelle gaine électrique pour chaque capteur de présence, de température, ... qu'on voudrait ajouter.
+
+C'est pourquoi de nombreux équipements doivent pouvoir __fonctionner en étant alimenté avec une simple pile__. Et comme on n'a pas envie de devoir changer les piles de plusieurs (dizaines) d'équipements tous les mois, il faut absolument que la technologie de communication soit la plus économe possible.
+
+Le champion dans cette catégorie est le protocole Enocean: sa consommation électrique est tellement faible qu'il peut même se passer de pile: le peu d'énergie d'énergie dont il a besoin peut être couvert par une cellule photovoltaïque ou en récupérant l'énergie de l'utilisateur, quand il appuie sur un bouton par exemple.
+
+![capteur enocean NodOn sans pile](https://www.enocean-alliance.org/wp-content/uploads/2017/04/NodOn_STP-2-1-05_EnOcean_none.png)
+
+
+#### un réseau maillé (aka. 'mesh')
+
+Un équipement dont la consommation d'énergie est contenue ne pourra pas émettre des informations sur une longue distance ; dans nos logements construits en dur, avec des murs porteurs, des dalles bétons, la puissance du signal a très vite fait d'être atténuée et donc une portée limitée. Dans ce cadre, un équipement risque de ne pas pouvoir communiquer avec ses congénères situées à l'autre bout de la maison.
+
+Certains protocoles domotiques intègrent une solution pour palier à ce problème: ils sont basés sur [une topologie 'maillée' (dite 'mesh')](https://fr.wikipedia.org/wiki/Topologie_mesh), qui __permet à un équipement de communiquer avec un autre même s'il est hors de portée__ ; pour cela il s'appuie sur des équipements adjacents qui relaieront ses informations - par saut successifs - jusqu'à la destination voulue.
+
+![topologie réseau maillé](https://fr.wikipedia.org/wiki/Topologie_mesh#/media/File:NetworkTopology-Mesh.png)
+
+En matière de domotique, on veut également que __les équipements puissent communiquer directement entre eux__, de façon décentralisée, sans avoir à passer par un élement tiers. Cela permet d'éviter qu'un seul équipement qui dysfonctionne mette à mal l'ensemble du fonctionnement du domicile.
+
+En effet, si j'ai un bouton qui doit actionner un volet, j'ai envie qu'ils puissent se parler en direct. 
+Si mes deux équipements dialoguaient en WiFi par exemple, ils devraient passer par un point d'accès intermédiaire. 
+
+Les réseaux maillés offrent ce second avantage comparé aux topologies de réseau plus classique (dites 'en étoile')
+

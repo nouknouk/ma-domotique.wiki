@@ -31,7 +31,7 @@ Le meilleur moyen de garantir la pérénité d'une solution technologique est d'
 
 En outre, en tant que professionnel de l'IT, je sais que je peux développer moi-même des choses taillées sur mesure en fonction de mes besoins.
 
-Des ressources open-source sont disponibles pour communiquer en zwave ; en premier lieu la [librairie openzwave](https://github.com/OpenZWave).
+Des ressources open-source sont disponibles pour communiquer en zwave ; en premier lieu la [librairie openzwave](https://github.com/OpenZWave) .
 
 #### le compromis: le prix
 
@@ -40,6 +40,8 @@ ZWave offre de nombreux avantages, mais il a un défaut majeur: tout cela a un p
 Là où certains équipements domotiques existent pour une poignée d'euros, le moindre équipement zwave démarre à 30€, avec une bonne moyenne à 50€. Si votre budget est contraint, cela peut peser lourd dans la balance.
 
 Ceci étant dit, il faut aussi mettre le prix en rapport avec le contexte: 
+
 - quand on investit dans une maison qui coûte plusieurs centaines de milliers d'euros, économiser quelques centaines d'euros sur un matériel qu'on espère pérenne pour une décénie (minimum) fait peu de sens.
+
 - dans le même esprit, il paraît 'normal' de dépenser 1000€ ou 1500€ pour un simple système d'alarme. La même somme représente de quoi équiper plus que décemment un logement avec une trentaine de modules zwave.
 

@@ -48,7 +48,7 @@ C'est pourquoi de nombreux équipements doivent pouvoir __fonctionner en étant 
 
 Le champion dans cette catégorie est le protocole Enocean: sa consommation électrique est tellement faible qu'il peut même se passer de pile: le peu d'énergie d'énergie dont il a besoin peut être couvert par une cellule photovoltaïque ou en récupérant l'énergie de l'utilisateur, quand il appuie sur un bouton par exemple.
 
-![capteur enocean NodOn sans pile](https://www.enocean-alliance.org/wp-content/uploads/2017/04/NodOn_STP-2-1-05_EnOcean_none.png)
+![capteur enocean NodOn sans pile](https://shop.swiss-domotique.ch/2632-large_default/nodon-enocean-temperature-and-humidity-sensor-white.jpg)
 
 
 #### un réseau maillé (aka. 'mesh')
@@ -57,7 +57,7 @@ Un équipement dont la consommation d'énergie est contenue ne pourra pas émett
 
 Certains protocoles domotiques intègrent une solution pour palier à ce problème: ils sont basés sur [une topologie 'maillée' (dite 'mesh')](https://fr.wikipedia.org/wiki/Topologie_mesh), qui __permet à un équipement de communiquer avec un autre même s'il est hors de portée__ ; pour cela il s'appuie sur des équipements adjacents qui relaieront ses informations - par saut successifs - jusqu'à la destination voulue.
 
-![topologie réseau maillé](https://fr.wikipedia.org/wiki/Topologie_mesh#/media/File:NetworkTopology-Mesh.png)
+![topologie mesh](https://upload.wikimedia.org/wikipedia/commons/8/8d/NetworkTopology-Mesh.png)
 
 En matière de domotique, on veut également que __les équipements puissent communiquer directement entre eux__, de façon décentralisée, sans avoir à passer par un élement tiers. Cela permet d'éviter qu'un seul équipement qui dysfonctionne mette à mal l'ensemble du fonctionnement du domicile.
 

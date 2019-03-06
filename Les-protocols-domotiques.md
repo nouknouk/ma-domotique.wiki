@@ -1,5 +1,3 @@
-# les protocoles en domotique:
-
 La liste des protocoles de communication est interminable: __tout le monde connaît le WiFi et le bluetooth__, des technos relativement généralistes et pensées d'abord pour les communications informatiques. 
 
 Mais il y a également une __foultitude d'autres protocoles spécialisés: Zwave, Zigbee, Edisio, Enocean, RF 433MHz, Lora, Sigfox, KNX, X3D__. Il y a de quoi être perdu quand on démarre dans la domotique.

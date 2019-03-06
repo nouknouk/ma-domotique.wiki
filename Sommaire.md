@@ -25,7 +25,7 @@ __Cette documentation est en cours de rédaction ; les parties documentées pré
 * Liste des périphériques zwave
 * téléinformation (consommation EDF)
 
-### Domotisations annexes et DIY.
+### Domotisations 'sur mesure', DIY.
 
 * [domotisation de deux portes de garage](portes-de-garage-domotis%C3%A9es)
 * sirènes DIY, domotisées à base d'arduino.

@@ -54,5 +54,9 @@ Orchestrer ces différents éléments demande deux choses:
 
 - que les éléments puissent dialoguer entre eux ; __cela implique que les équipements partagent une même technologie de communication, on appelle ça un "protocole"__. Il existe de très nombreux protocoles, chacun avec leurs avantages et leurs inconvénients. Il est également possible de faire dialoguer des équipements ayant différents protocoles, mais ce sera au prix d'un équipement intermédiaire qui servira d'"interprète" entre les deux protocoles.
 
-- que certains éléments puissent mettre en oeuvre l'"intelligence" qu'on voudra mettre dans notre domotique ; il faut donc des équipement sur lequels on peut __définir les scénarios__ évoqués si avant.
+- que certains éléments puissent mettre en oeuvre l'"intelligence" qu'on voudra mettre dans notre domotique ; il faut donc des équipement sur lequels on peut __définir les scénarios__ évoqués si avant. Typiquement c'est le rôle de la 'box' domotique.
+
+#### Continuer avec:
+- [Les protocoles domotiques](les-protocoles-domotiques)
+- [La box domotique](la-box-domotique)
 

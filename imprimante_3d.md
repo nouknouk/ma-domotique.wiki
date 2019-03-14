@@ -1,0 +1,1 @@
+![imprimante 3D vue générale](diy/imprimante_3d/box_imprimante_3d.jpg)

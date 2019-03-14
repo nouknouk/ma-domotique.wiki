@@ -29,3 +29,4 @@ __Cette documentation est en cours de rédaction ; les parties documentées pré
 
 * [domotisation de deux portes de garage](portes-de-garage-domotis%C3%A9es)
 * sirènes DIY, domotisées à base d'arduino.
+* [une boite pour l'imprimante 3D](imprimante_3d)

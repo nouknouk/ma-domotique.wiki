@@ -34,6 +34,9 @@ J'ai testé plusieurs types de caméras:
 
     * __bilan__: solution mise de côté ; j'y reviendrai peut-être un jour pour une sonnette + interphone.
 
+![piCam fisheye](img/pi_cam.jpg)
+
+
 - une caméra [Foscam FI9903P](https://www.amazon.fr/gp/product/B00MO65EUE/ref=oh_aui_search_asin_title?ie=UTF8&psc=1)
 
     * __avantages__: marque (re)connue ; semble fiable ; pour l'extérieur ; filaire ; ouverte ; demi-grand-angle
@@ -42,12 +45,16 @@ J'ai testé plusieurs types de caméras:
 
     * __bilan__: j'en ai une, pour le jardin qui fonctionne bien ; je leur préfère désormais les Wanscam HW0022.
 
+![foscam fi9903p](img/foscam_fi9903p.jpg)
+
 - des caméras [Xiaomi Xiaofang Smart 1080P](https://blog.nord-domotique.com/camera-xiaomi-xiaofang-smart-1080p/)
     * __avantages__: prix faible (25€), petites et très discrètes ; [possibilité de les 'hacker'](https://github.com/samtap/fang-hacks) pour se passer du cloud chinois ; bonne qualité d'image ; grand angle.
 
     * __inconvénients__: intérieur uniquement ; WiFi uniquement ; hack nécessaire pour se passer du cloud ; fiabilité ?
 
     * __bilan__: j'en avais deux pour l'intérieur, mais des problèmes de chauffe les faisaient planter plus ou moins régulièrement ; j'ai fini par les remplacer par des Wanscam HW0022.
+
+![xiaomi xiaofang](img/xiaomi_xiaofang.jpg)
 
 - des caméras [Wanscam HW0022](https://lunarok-domotique.com/2019/01/wanscam-hw0022-1080p-a-35e/)
 
@@ -57,6 +64,7 @@ J'ai testé plusieurs types de caméras:
 
     * __bilan__: __c'est ma caméra de référence désormais__ ; j'en ai 4 à la maison, dont une en extérieur ; elles fonctionnent parfaitement.
 
+![wanscam HW0022](wanscam_hw0022.jpg)
 
 ### intégration logicielle dans l'écosystème domotique:
 

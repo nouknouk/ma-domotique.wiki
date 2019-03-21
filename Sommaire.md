@@ -14,9 +14,9 @@ __Cette documentation est en cours de rédaction ; les parties documentées pré
 
 ### Les travaux pour rénover et domotiser la maison
 
-* cabler un neutre pour les modules domotiques des lumières
+* cabler un neutre pour les modules domotiques des lumières.
 * câbler une prise réseau dans une gaine existante.
-* motoriser des volets roulants
+* motoriser et domotiser des volets roulants manuels.
 
 ### Le coeur de la domotique: serveur domotique, zwave, zigbee...
 

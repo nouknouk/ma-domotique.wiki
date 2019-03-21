@@ -2,11 +2,14 @@
 
 ### matériel
 
-C'est un mini-serveur à base de processur Intel Atom z8350. Il:
+C'est un mini-serveur 'Z83ii' à base de processur Intel Atom z8350. Il:
 * est bien fourni: 2Go de RAM, 32Go de disque SSD, WiFi, Bluetooth, Ethernet gigabit, USB3, etc...
 * une licence Windows 10 est fournie, mais chez moi, ça tourne sous linux (debian). What else ?
+* est proposé à un prix abordable (de l'ordre de 80€).
 
-Sur le net, on voit très très souvent des solutions domotiques architecturées autour d'un raspberry pi. C'était mon cas au tout début et j'en suis très largement revenu ; j'en viens à déconseiller cette option désormais car:
+![serveur Z83ii](img/z83ii.jpg)
+
+Sur le net, on voit très très souvent des __solutions domotiques architecturées autour d'un raspberry pi__. C'était mon cas au tout début et j'en suis très largement revenu ; __j'en viens à déconseiller cette option désormais__ car:
 
 * l'attrait principal d'un raspberry, c'est son prix affiché (35€) ; mais on oublie un peu trop vite tous les coûts cachés qui s'additionnent ensuite très, très rapidement: une carte SD, une alimentation digne de ce nom (3 amprères), on en viendra rapidement à ajouter un disque SSD ; on devra alors opter pour un hub USB auto-alimenté, etc... Dans les faits, les 80€ qu'on dépensera pour un mini-pc Atom seront bien vite dépassés avec un raspberry.
 

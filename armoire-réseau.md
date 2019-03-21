@@ -6,21 +6,21 @@ C'est le point de départ de l'installation: il faut un endroit où sont __centr
 
 L'emplacement est crucial et dépend fortement de la topologie de votre maison ; les critères principaux:
 * avoir une alimentation électrique
-* avoir la possibiltié de tirer une ligne jusqu'au point d'arrivée de la ligne téléphone / fibre.
-* avoir la possibilité de tirer des cables vers le tableau électrique de la maison, car:
+* pouvoir tirer une ligne jusqu'au point d'arrivée de la ligne téléphone / fibre.
+* pouvoir tirer des cables vers le tableau électrique de la maison, car:
     * c'est bien souvent de là que partent la plupart des gaines qui permettront d'accèder aux pièces de la maison
     * on pourra installer un module de téléinformation sur le compteur électrique pour faire un relevé temps-réel de la consommation
 * un endroit pas trop excentré si on planifie l'utilisation d'un réseau domotique sans fil (zwave, zigbee, ...) pour les problématiques de portées.
-* si possible le mettre dans un endroit pas trop sujet aux hautes températures en été.
-* si possible le mettre dans un endroit loin des espaces de vie pour que le bruit généré par les équipements ne soit pas un problème.
+* protégé des hautes températures en été.
+* loin des espaces de vie pour que le bruit généré par les équipements ne soit pas un problème.
 
-Personnellement, l'armoire réseau a trouvé sa place dans la buanderie. une grosse gaine technique qui passe dans le vide-sanitaire me permet de rejoindre le tableau électrique, la ligne fibre, et différents points de la maison pour cabler en ethernet.
+Personnellement, l'armoire réseau a trouvé sa place dans la buanderie. une grosse gaine technique passe dans le vide-sanitaire et rejoint: le tableau électrique, la ligne fibre, plus différents points de la maison cablés en ethernet.
 
 # le matériel
 
 ## la boite et la base:
 
-* l'armoire 19 pouces 9 unités (aka. 9U) SOHORack RackMatic [106€ chez amazon](https://www.amazon.fr/gp/product/B00O95JW3I) ; on peut faire sans pour moins cher (genre avec un hack de meuble ikea), mais ça fait plus propre (et j'avais envie de monter au moins une fois dans ma vie une vraie armoire).
+* l'armoire est une 19 pouces 9 unités (aka. 9U) SOHORack RackMatic [106€ chez amazon](https://www.amazon.fr/gp/product/B00O95JW3I) ; on peut faire sans pour moins cher (genre avec un hack de meuble ikea), mais c'est plus propre, plus solide ... et j'avais envie de monter au moins une fois dans ma vie une vraie armoire réseau.
 
 * un patch panel DeLOCK 43277 (pour monter les prises RJ45 dans l'armoire) ; [16.81€ chez Amazon](https://www.amazon.fr/gp/product/B00O290QH2)
 
@@ -75,11 +75,11 @@ Il dispose d'une batterie et permet de garantir le fonctionnement de l'installat
 
 ## le switch (TP-Link TL-SG1016DE)
 
-    * 16 ports, parce qu'on a (très) vite fait d'avoir un besoin supérieur à ce qu'on avait prévu au départ.
+ * 16 ports, parce qu'on a (très) vite fait d'avoir un besoin supérieur à ce qu'on avait prévu au départ.
 
-    * administrable: permet de créer des VLANs, soit des sous-réseaux parfaitements étanches les des autres pour garantir la sécurité des équipements critiques de la domotique. Ainsi les équipements critiques (caméra, serveur domotique, etc...) peuvent se situer sur un sous réseau en totale autarcie
+ * administrable: permet de créer des VLANs, soit des sous-réseaux parfaitements étanches les des autres pour garantir la sécurité des équipements critiques de la domotique. Ainsi les équipements critiques (caméra, serveur domotique, etc...) peuvent se situer sur un sous réseau en totale autarcie
 
-    * celui-ci n'est pas PoE (aka. power over ethernet): j'ai bien certains périphériques qui sont alimentés via les câbles réseau (caméras, borne WiFi), mais je le fais par une méthode plus simple, plus souple et beaucoup moins coûteuse en réutilisant une partie des fils des cables pour y injecter l'alimentation.
+ * ce switch n'est pas PoE (aka. power over ethernet): j'ai bien certains périphériques qui sont alimentés via les câbles réseau (caméras, borne WiFi), mais je le fais par une méthode plus simple, plus souple et beaucoup moins coûteuse en réutilisant une partie des fils des cables pour y injecter l'alimentation.
 
 ## le serveur domotique (Z83II):
 
@@ -87,17 +87,9 @@ C'est un mini-serveur à base de processur Intel Atom z8350. Il:
 * gère tout le(s) logiciel(s) de domotique
 * gère les 5 caméras, leur détection de mouvement (via le logiciel [motion](https://doc.ubuntu-fr.org/motion))
 * est bien fourni: 2Go de RAM, 32Go de disque SSD, WiFi, Bluetooth, Ethernet gigabit, USB3, etc...
-* une licence Windows 10 est fournie, mais chez moi, ça tourne sous linux (debian)
+* une licence Windows 10 est fournie, mais chez moi, ça tourne sous linux (debian). What else ?
 
-Sur le net, on voit très très souvent des solutions domotiques architecturées autour d'un raspberry pi. C'était mon cas au tout début et j'en suis très largement revenu ; j'en viens à déconseiller cette option désormais car:
-
-* l'attrait principal d'un raspberry, c'est son prix affiché (35€) ; mais on oublie un peu trop vite tous les coûts cachés qui s'additionnent ensuite très, très rapidement: une carte SD, une alimentation digne de ce nom (3 amprères), on en viendra rapidement à ajouter un disque SSD ; on devra alors opter pour un hub USB auto-alimenté, etc... Dans les faits, les 80€ qu'on dépensera pour un mini-pc Atom seront bien vite dépassés avec un raspberry.
-
-* un Atom, c'est un CPU Intel, avec une architecture x86 ; c'est plus compatible que n'importe quelle autre architecture pour installer n'importe quel logiciel/firmware un tant soit peu exotique, comparé à de l'ARM
-
-* un raspberry qui tourne sur une carte SD, c'est la __certitude absolue__ que votre carte SD va finir par cramer et votre système domotique tomber en rade dans 12 à 18 mois maximum. Une carte SD n'est pas du tout prévue pour servir de disque dur, les écritures incessantes dessus vont la tuer très rapidement.
-
-* le raspberry est limité en ce qui concerne l'alimentation des périphérique USB qui sont branchés dessus ; j'en ai fait l'expérience en perdant des journées entières à le comprendre, lorsque ma clef USB zwave semblait fonctionner mais avait de gros problèmes de portées ; en fait c'était le raspberry qui était incapable de lui fournir assez de jus, malgré une alimentation du raspberry 'officielle' et dimensionnée comme il fallait.
+Plus d'infos [ici](serveur_domotique)
 
 ## le cable réseau:
 

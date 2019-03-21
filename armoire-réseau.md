@@ -2,6 +2,8 @@
 
 C'est le point de départ de l'installation: il faut un endroit où sont __centralisés les équipements réseaux et multimédias 'techniques' de la maison__: box internet, switch, serveurs, etc... Le top est d'avoir une armoire réseau dédiée pour héberger tout ce petit monde.
 
+![vue générale de l'armoire réseau](reseau/armoire_reseau_vue_generale.jpg)
+
 # choisir l'emplacement
 
 L'emplacement est crucial et dépend fortement de la topologie de votre maison ; les critères principaux:

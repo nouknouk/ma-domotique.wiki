@@ -66,7 +66,20 @@ Si mes deux équipements dialoguaient en WiFi par exemple, ils devraient passer 
 
 Les réseaux maillés offrent ce second __avantage d'une communication décentralisée__, comparé aux topologies de réseau plus classique (dites 'en étoile')
 
-#### Continuer avec:
-- Le [protocole ZWave](zwave) (protocole principal dans mon installation)
-- Le [protocole Zigbee](zigbee) (protocole secondaire dans mon installation)
+### une approche multi-protocoles:
+
+Au final, chaque protocole a ses avantages et ses inconvénients en fonction de chaque besoin; il est illusoire de penser qu'un seul protocole couvrira parfaitement tous ces besoins, et l'approche la plus pragmatique est donc d'utiliser plusieurs protocoles en parallèle.
+
+Dans mon cas, j'utilise:
+
+- Le __[protocole ZWave](zwave)__ comme protocole principal dans mon installation, pour tous les équipements critiques de la maison. Son ouverture, sa capacité à communiquer sans fil (facilité d'installation), et le fait qu'il continue de fonctionner même si la box domotique centrale vient à tomber en panne l'ont emporté.
+
+- Le __[protocole Zigbee](zigbee)__ et ses périphériques chinois à prix plancher permettent de compléter l'installation avec des capteurs sans fil non critiques pour un coût très faible (un capteur de température / humidité ou un bouton, c'est moins de 10 euros chez les marchands chinois).
+
+- Le __réseau ethernet filaire__ est central pour tous les équipements informatiques (serveurs, ordinateurs, ...) et apporte (gros) débit, sécurité et fiabilité. C'est également le protocole utilisé par les caméras de la maison.
+
+- Le __WiFi__ sert quant à lui pour les équipements mobiles (smartphone, ordinateur portable, Google Home) et là où il n'était pas possible de tirer facilement un cable ethernet lors de la rénovation (ex: les [portes de garage domotisées](portes-de-garage-domotisées))
+
+- On pourrait même inclure dans la liste l'__USB__ qui est le moyen de communication entre ma box domotique et le petit boitier qui gère les sirènes d'alarme, et entre le module de téléinformation pour le relevé de la consommation de courant au compteur.
+
 

@@ -22,7 +22,9 @@ Le serveur fait tourner:
 
 - le [logiciel motion](https://doc.ubuntu-fr.org/motion), pour récupérer et analyser les flux vidéos provenant [des 5 caméras](cameras)
 
-- le [logiciel Jeedom](https://www.jeedom.com/site/fr/soft.html), qui me sert essentiellement de 'hub zwave' pour gérer la communication avec les périphériques zwave de la maison ; c'est en attendant que mon logiciel perso, [domonode](domonode), qui est le vrai point central de la domotique de la maison, ait un plugin zwave digne de ce nom.
+- [domonode](domonode), un logiciel perso, est le vrai point central de la domotique de la maison ; c'est une sorte de 'super logiciel de box domotique' fait sur mesure pour mes besoins.
+
+- le [logiciel Jeedom](https://www.jeedom.com/site/fr/soft.html), me sert uniquement de 'hub zwave' pour gérer la communication avec les périphériques zwave de la maison ; en attendant que [domonode](domonode) ait un plugin zwave digne de ce nom.
 
 - quelques scripts ad-hoc et pages web pour des besoins ponctuels (par exemple pour aggréger des captures d'image des caméras à la demande).
 

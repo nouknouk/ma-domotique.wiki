@@ -24,10 +24,12 @@ __Cette documentation est en cours de rédaction ; les parties documentées pré
 * [le protocole Zigbee](zigbee)
 * [le serveur domotique, clefs ZWave, Zigbee (Zigate)](serveur_domotique)
 * [domonode: mon logiciel perso de gestion domotique](domonode)
-* téléinformation (consommation EDF)
+* [téléinformation (consommation EDF)](teleinfo)
 
 ### Domotisations 'sur mesure', DIY.
 
 * [domotisation de deux portes de garage](portes-de-garage-domotis%C3%A9es)
-* sirènes DIY, domotisées à base d'arduino.
+* [alarmduino: deux sirènes domotisées à base d'arduino](alarmduino)
+* [un hack ikea de rangement de jouets avec LEDs domotisés](meuble_ikea)
+* [une matrice de LEDs pour afficher des infos](matrice_led_16x16)
 * [une boite pour l'imprimante 3D](imprimante_3d)

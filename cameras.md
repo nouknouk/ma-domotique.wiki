@@ -64,7 +64,7 @@ J'ai testé plusieurs types de caméras:
 
     * __bilan__: __c'est ma caméra de référence désormais__ ; j'en ai 4 à la maison, dont une en extérieur ; elles fonctionnent parfaitement.
 
-![wanscam HW0022](wanscam_hw0022.jpg)
+![wanscam HW0022](img/wanscam_hw0022.jpg)
 
 ### intégration logicielle dans l'écosystème domotique:
 

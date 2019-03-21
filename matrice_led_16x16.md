@@ -31,7 +31,7 @@ pour les premiers tests, nous avons utilisé un arduino: sa tension de fonctionn
 
 ![boite en plexi](img/matrice_led_2.jpg)
 
-Nous avons ensuite découpé le bandeau en 16 bouts de 16 LEDs et nous les avons solidarisés sur une plaque de récupération (en l'occurrence du fermacel). Les bouts de bandeaux sont reliés entre eux au moyen des prises ad-hoc.
+Nous avons ensuite découpé le bandeau en 16 bouts de 16 LEDs et nous les avons solidarisés sur une plaque de récupération (en l'occurrence le fond d'un meuble ikea). Les bouts de bandeaux sont reliés entre eux au moyen des prises ad-hoc.
 
 ![boite en plexi](img/matrice_led_4.jpg)
 

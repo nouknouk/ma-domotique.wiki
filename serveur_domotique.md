@@ -3,8 +3,6 @@
 ### matériel
 
 C'est un mini-serveur à base de processur Intel Atom z8350. Il:
-* gère tout le(s) logiciel(s) de domotique
-* gère les 5 caméras, leur détection de mouvement (via le logiciel [motion](https://doc.ubuntu-fr.org/motion))
 * est bien fourni: 2Go de RAM, 32Go de disque SSD, WiFi, Bluetooth, Ethernet gigabit, USB3, etc...
 * une licence Windows 10 est fournie, mais chez moi, ça tourne sous linux (debian). What else ?
 
@@ -22,9 +20,9 @@ Sur le net, on voit très très souvent des solutions domotiques architecturées
 
 Le serveur fait tourner:
 
-- le logiciel motion, pour récupérer et analyser les flux vidéos provenant des 5 caméras
+- le [logiciel motion](https://doc.ubuntu-fr.org/motion), pour récupérer et analyser les flux vidéos provenant [des 5 caméras](cameras)
 
-- le logiciel Jeedom, qui sert essentiellement de 'hub zwave' pour gérer la communication avec les périphériques zwave de la maison ; ceci en attendant que mon logiciel perso 'domonode' (qui est le vrai point central de la domotique de la maison) ait un plugin pour le zwave digne de ce nom.
+- le [logiciel Jeedom](https://www.jeedom.com/site/fr/soft.html), qui me sert essentiellement de 'hub zwave' pour gérer la communication avec les périphériques zwave de la maison ; c'est en attendant que mon logiciel perso, [domonode](domonode), qui est le vrai point central de la domotique de la maison, ait un plugin zwave digne de ce nom.
 
 - quelques scripts ad-hoc et pages web pour des besoins ponctuels (par exemple pour aggréger des captures d'image des caméras à la demande).
 

@@ -22,7 +22,7 @@ __Cette documentation est en cours de rédaction ; les parties documentées pré
 
 * [le protocole ZWave](zwave)
 * [le protocole Zigbee](zigbee)
-* serveur domotique, clefs ZWave, Zigbee (Zigate)
+* [le serveur domotique, clefs ZWave, Zigbee (Zigate)](serveur_domotique)
 * [domonode: mon logiciel perso de gestion domotique](domonode)
 * téléinformation (consommation EDF)
 

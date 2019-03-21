@@ -45,3 +45,11 @@ Ceci étant dit, il faut aussi mettre le prix en rapport avec le contexte:
 
 - dans le même esprit, il paraît 'normal' de dépenser 1000€ ou 1500€ pour un simple système d'alarme. La même somme représente de quoi équiper plus que décemment un logement avec une trentaine de modules zwave.
 
+#### mon protocole 'principal':
+
+Le protocole ZWave est devenu mon protocole 'principal' dans ma maison: c'est lui qui est utilisé pour tous les périphériques domotique 'critiques' de la maison, ceux qui doivent fonctionner tout le temps quoi qu'il advienne (et même si ma box domotique tombe en rade).
+
+A ce jour j'ai grosso modo 80 modules domotiques contrôlés par une clef ZWave USB de Aeotec Gen5.
+
+![liste périphériques zwave](img/liste_periph_zwave.png)
+

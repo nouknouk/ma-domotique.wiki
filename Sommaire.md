@@ -8,12 +8,9 @@ __Cette documentation est en cours de rédaction ; les parties documentées pré
 
 ### Le coeur IT de la maison: le réseau informatique
 
-* [le protocole ZWave](zwave)
-* [le protocole Zigbee](zigbee)
 * [armoire réseau, box internet, switch, serveurs et autres petits trucs](armoire-réseau)
 * câbler la maison avec du câble réseau
 * les caméras
-* [domonode: mon logiciel perso de gestion domotique](domonode)
 
 ### Les travaux pour rénover et domotiser la maison
 
@@ -23,8 +20,10 @@ __Cette documentation est en cours de rédaction ; les parties documentées pré
 
 ### Le coeur de la domotique: serveur domotique, zwave, zigbee...
 
+* [le protocole ZWave](zwave)
+* [le protocole Zigbee](zigbee)
 * serveur domotique, clefs ZWave, Zigbee (Zigate)
-* Liste des périphériques zwave
+* [domonode: mon logiciel perso de gestion domotique](domonode)
 * téléinformation (consommation EDF)
 
 ### Domotisations 'sur mesure', DIY.

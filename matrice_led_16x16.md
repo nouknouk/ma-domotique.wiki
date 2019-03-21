@@ -12,6 +12,8 @@ Un petit projet DIY a été l'occasion d'initier mon jeune fils aux joies du bri
 
 - l'ESP32 travaille avec des tensions de 3.3V pour les données ; par contre le bandeau travaille en 5V ; il faut donc un petit composant pour passer du 3.3V au 5V. Le composant en question est une petite puce répondant au doux nom de SN74HCT245N ; elle dispose de 8 entrées sorties ; on n'en utilisera qu'une seule. [3€ sur aliexpress](https://www.aliexpress.com/item/5PCS-SN74HCT245N-DIP20-SN74HCT245-DIP-74HCT245-74HCT245N-new-and-original-IC-free-shipping/32537892034.html)
 
+- des connecteurs 'tout faits' à 4 fils (4 pins) pour reliers les bandeaux ensembles ; [3.70€ la dizaine sur aliexpress](https://www.aliexpress.com/item/10pcs-2pin-3pin-4pinl-double-Connector-Cable-For-Single-Color-3528-5050-WS2811-WS2812B-5050-RGB/32736932143.html) ; il en faut une vingtaine.
+
 - un petit condensateur pour lisser l'alimentation
 
 - une résistance pour la sortie 'données' vers le bandeau (qui injecte les ordres pour chaque LED).

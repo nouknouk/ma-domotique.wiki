@@ -16,28 +16,27 @@ Mais je suis un geek pathologique, donc à un moment m'est venu l'envie de faire
 
 J'ai appelé ce logiciel perso `domonode`, et (un jour) il sera [publié sous licence open-source sur github](https://github.com/nouknouk/domonode)
 
-#### les entités:
-
-Le logiciel se veut extrêmement générique: c'est une sorte de framework très basique qui expose des __entités__: 
-- des objets qui ont un type (`valeur`, `commande` (=action), ou `lien` vers une autre entité) 
-- chaque entité peut avoir des attributs qui lui sont rattachés.
-- chaque entité peut avoir d'autres entités qui sont ses enfants.
-
-Au final, domonode pourrait donc se résumer à un arbre d'entités.
-
+Le logiciel se veut extrêmement générique: c'est une sorte de framework très basique qui expose des __entités__ via des __plugins__. Au final, domonode pourrait donc se résumer à un arbre d'entités.
 
 #### les plugins:
 
-Pour peupler cette arbre, le programme va charger des __plugins__ ; un plugin sert:
+Au démarrage de domonode, le programme charge des __plugins__ ; un plugin sert:
 
 - soit à __ajouter des fonctionnalités__ dans domonode. par exemple le plugin `trigger` permet de programmer le lancement d'entités `commande` quand quelque chose se produit (ex: telle entité `valeur` a dépassé tel chiffre)
 
 - soit à __exposer de nouvelles entités__ dans cet arbre. Par exemple le plugin `teleinfo` va exposer plusieurs valeurs récupérées de mon compteur électrique: consommation instantanée, cumulée, etc...
 
-Un exemple de plugins déjà écrits:
+Exemple de plugins déjà écrits:
 
 ![list of plugins](https://raw.githubusercontent.com/nouknouk/domonode/master/screenshots/screenshot_plugins.png)
 
+
+#### les entités:
+
+Sont:
+- des objets qui ont un type (`valeur`, `commande` (=action), ou `lien` vers une autre entité) 
+- chaque entité peut avoir des attributs qui lui sont rattachés.
+- chaque entité peut avoir d'autres entités qui sont ses enfants.
 
 Quelques exemples d'entités:
 

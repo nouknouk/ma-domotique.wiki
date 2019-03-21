@@ -53,3 +53,4 @@ A ce jour j'ai grosso modo 80 modules domotiques contrôlés par une clef ZWave 
 
 ![liste périphériques zwave](img/liste_periph_zwave.png)
 
+Attention à ce que vous achetez: __certains équipements__ sont disponibles en import direct de Chine : si c'est un gros avantage pour avoir des tarifs bas, __ça ne garantit pas de certification vis à vis des normes de sécurité françaises et européennes__. Il faut donc faire très attention à ce qu'on achète, et en particulier les modules amenés à fonctionner avec du courant fort (220 volts).

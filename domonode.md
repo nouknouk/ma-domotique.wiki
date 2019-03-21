@@ -18,7 +18,7 @@ J'ai appelé ce logiciel perso `domonode`, et (un jour) il sera [publié sous li
 
 Le logiciel se veut extrêmement générique: c'est une sorte de framework très basique qui expose des __entités__ via des __plugins__. Au final, domonode pourrait donc se résumer à un arbre d'entités.
 
-#### les plugins:
+## les plugins:
 
 Au démarrage de domonode, le programme charge des __plugins__ ; un plugin sert:
 
@@ -31,7 +31,7 @@ Exemple de plugins déjà écrits:
 ![list of plugins](https://raw.githubusercontent.com/nouknouk/domonode/master/screenshots/screenshot_plugins.png)
 
 
-#### les entités:
+## les entités:
 
 Sont:
 - des objets qui ont un type (`valeur`, `commande` (=action), ou `lien` vers une autre entité) 

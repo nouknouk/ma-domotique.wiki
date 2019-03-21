@@ -67,4 +67,6 @@ Si mes deux équipements dialoguaient en WiFi par exemple, ils devraient passer 
 Les réseaux maillés offrent ce second __avantage d'une communication décentralisée__, comparé aux topologies de réseau plus classique (dites 'en étoile')
 
 #### Continuer avec:
-- [Mon choix du protocole ZWave](zwave)
+- Le [protocole ZWave](zwave) (protocole principal dans mon installation)
+- Le [protocole Zigbee](zigbee) (protocole secondaire dans mon installation)
+

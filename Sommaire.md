@@ -5,10 +5,11 @@ __Cette documentation est en cours de rédaction ; les parties documentées pré
 
 * [introduction / les concepts de base en domotique](Concepts-de-base)
 * [les protocoles domotiques](Les-protocoles-domotiques)
-* [le protocole ZWave]((mon-choix-du)-zwave)
 
 ### Le coeur IT de la maison: le réseau informatique
 
+* [le protocole ZWave](zwave)
+* [le protocole Zigbee](zigbee)
 * [armoire réseau, box internet, switch, serveurs et autres petits trucs](armoire-réseau)
 * câbler la maison avec du câble réseau
 * les caméras

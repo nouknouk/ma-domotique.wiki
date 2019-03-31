@@ -2,13 +2,29 @@
 
 L'intégration de caméras dans un projet domotique a plusieurs utilités:
 
-- constituer un __élement dissuasif__ contre les tentatives d'effraction: une ou plusieurs caméras extérieures donneront une indication forte à d'éventuels voleurs que la maison est équipées en matière de sécurité ; si ça peut les inciter à 'passer leur tour', c'est tout bénef'.
+- constituer un __élement dissuasif__ contre les tentatives d'effraction: une ou plusieurs caméras extérieures donneront une indication forte à d'éventuels voleurs que la maison est équipée en matière de sécurité ; si ça peut les inciter à 'passer leur tour', c'est tout bénefice.
 
 - pouvoir __surveiller l'état de la maison quand on est loin__ (en vacances, au travail) ; associé à d'autres équipements domotiques qui peuvent envoyer des alertes (capteur d'innondation, de fumée, ...), cela permet de se faire une idée rapide et de façon efficace de l'état de la maison.
 
 - avoir un __retour visuel quand quelqu'un sonne à notre porte__ ; l'idéal serait d'avoir un mécanisme en 'temps réel' pour pouvoir discuter en direct avec une personne à notre porte, via un système style 'interphone' qui passe par internet.
 
 - pouvoir surveiller mes poissons, histoire de voir s'ils ne fichent pas le bazar en mon absence ;)
+
+
+#### ce que les caméras ne feront pas:
+
+- **permettre d'identifier un intrus**, fournir des éléments probant pour une enquête: en un mot comme en 100, si c'était vraiment efficace, depuis le temps, ça se saurait. Les caméras sont essentiellement un **outil de prévention** pour moi ; si un intrus est fermement décidé à visiter votre domicile (et pas un autre) rien - et encore moins quelques caméras - ne l'empêcheront de le faire. Par contre, leur présence cela pourra éventuellement dissuader des voleurs opportunistes de passer à l'acte.
+
+- faire de la vraie **détection de présence**: pratiquement toutes les marques mettent en avant la capacité de leurs caméras à détecter du mouvement: là aussi en u nmot comme en 100: **ça ne marche pas** ; la caméra ne peut que se baser sur une analyse des 'mouvements' dans les images qu'elle génère, mais il y a mille et une raison pour qu'il y ait du mouvement sans qu'il y ait de la présence:
+
+  * des insectes qui sont spécialement attirés par les leds infrarouges de vision de nuit
+  * l'araignée qui ne manquera pas de vous tisser un fil qui viendra se promener devant l'objectif au gré des mouvements d'air
+  * les gouttes de pluie
+  * les changements brutaux de luminosité (un nuage passe devant le soleil)
+  * etc...
+
+Bref: **aucune chance d'avoir le moindre début de fiabilité avec de la détection de présence via une caméra** ; dans ce domaine, seuls les équipements prévus pour ça (et basés pour la plupart sur la reconnaissance de mouvements dans le spectre infrarouge) s'avéreront utilisables au quotidien.
+
 
 ### points d'attention:
 
@@ -105,4 +121,7 @@ Ainsi:
 - le nettoyage régulier permet de garder un besoin en espace de stockage constant.
 
 - en cas de cambriolage, il y a de grandes chances que les serveurs de la maison (et notamment le NAS) se volatilisent. La copie distante assure que même dans ce cas, je garderai une trace des vidéos.
+
+
+
 

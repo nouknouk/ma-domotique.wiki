@@ -15,7 +15,7 @@ L'intégration de caméras dans un projet domotique a plusieurs utilités:
 
 - **permettre d'identifier un intrus**, fournir des éléments probant pour une enquête: en un mot comme en 100, si c'était vraiment efficace, depuis le temps, ça se saurait. Les caméras sont essentiellement un **outil de prévention** pour moi ; si un intrus est fermement décidé à visiter votre domicile (et pas un autre) rien - et encore moins quelques caméras - ne l'empêcheront de le faire. Par contre, leur présence cela pourra éventuellement dissuader des voleurs opportunistes de passer à l'acte.
 
-- faire de la vraie **détection de présence**: pratiquement toutes les marques mettent en avant la capacité de leurs caméras à détecter du mouvement: là aussi en u nmot comme en 100: **ça ne marche pas** ; la caméra ne peut que se baser sur une analyse des 'mouvements' dans les images qu'elle génère, mais il y a mille et une raison pour qu'il y ait du mouvement sans qu'il y ait de la présence:
+- faire de la vraie **détection de présence**: pratiquement toutes les marques mettent en avant la capacité de leurs caméras à détecter du mouvement: là aussi en un mot comme en 100: **ça ne marche pas** ; la caméra ne peut que se baser sur une analyse des 'mouvements' dans les images qu'elle génère, mais il y a mille et une raison pour qu'il y ait du mouvement sans qu'il y ait de la présence:
 
   * des insectes qui sont spécialement attirés par les leds infrarouges de vision de nuit
   * l'araignée qui ne manquera pas de vous tisser un fil qui viendra se promener devant l'objectif au gré des mouvements d'air

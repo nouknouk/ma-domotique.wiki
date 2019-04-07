@@ -111,7 +111,7 @@ Pour ne pas dériver vers une tendance à la 'big brother' et pour le respect de
 Quand les caméras sont allumées, __le [logiciel motion](https://doc.ubuntu-fr.org/motion)__, installé sur le serveur domotique se connecte à toutes les caméras. Il lit en permanence le flux vidéo et __analyse s'il y a du mouvement__ ou pas.
 Quand du mouvement est détecté:
 - le __flux vidéo est enregistré__, d'abord en local, sur le pseudo-NAS de la maison
-- une __copie est faite sur un serveur distant__, hébergé chez OVH (un [Kimsufi KS-3](https://www.kimsufi.com/fr/serveurs.xml))
+- une __copie est faite en temps réel sur un serveur distant__, hébergé chez OVH (un [Kimsufi KS-3](https://www.kimsufi.com/fr/serveurs.xml))
 - un mécanisme de __nettoyage régulier des fichiers__ assure que les fichiers plus vieux qu'une semaine sont automatiquement effacés (hors intervention manuelle).
 
 Ainsi:

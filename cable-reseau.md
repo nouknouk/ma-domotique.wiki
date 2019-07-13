@@ -25,13 +25,13 @@ Par ordre croissant de qualité de blindage, on a:
 
 La section des fils dans un cable réseau est le plus souvent exprimée au moyen de l'unité AWG suivi d'un nombre, par exemple `AWG 24`. Cette unité est un peu particulière, car plus le nombre est petit, plus le cable est gros, et donc mieux c'est.
 
-- **AWG 20**: diamètre: 0,8120mm ; résistance: 34,5 ohm.km
-- **AWG 21**: diamètre: 0,7230mm ; résistance: 44,0 ohm.km
-- **AWG 22**: diamètre: 0,6440mm ; résistance: 54,8 ohm.km
-- **AWG 23**: diamètre: 0,5730mm ; résistance: 70,1 ohm.km
-- **AWG 24**: diamètre: 0,5110mm ; résistance: 89,2 ohm.km
-- **AWG 25**: diamètre: 0,4550mm ; résistance: 111,0 ohm.km
-- **AWG 26**: diamètre: 0,4050mm ; résistance: 146,0 ohm.km
+- **AWG 20**: diamètre: 0,8120mm ; résistance: 34,5 ohm/km
+- **AWG 21**: diamètre: 0,7230mm ; résistance: 44,0 ohm/km
+- **AWG 22**: diamètre: 0,6440mm ; résistance: 54,8 ohm/km
+- **AWG 23**: diamètre: 0,5730mm ; résistance: 70,1 ohm/km
+- **AWG 24**: diamètre: 0,5110mm ; résistance: 89,2 ohm/km
+- **AWG 25**: diamètre: 0,4550mm ; résistance: 111,0 ohm/km
+- **AWG 26**: diamètre: 0,4050mm ; résistance: 146,0 ohm/km
 
 Le diamètre est d'autant plus important si vous envisagez d'utiliser les cables pour faire transiter non seulement des données sur le réseau, mais en profiter aussi pour alimenter certains objects (point d'accès wifi, caméra, ...)
 A ce titre, prendre de l'AWG 23 me semble être un minimum.
@@ -41,3 +41,74 @@ A ce titre, prendre de l'AWG 23 me semble être un minimum.
 Personellement, j'ai opté pour du câble catégorie 7, S/FTP en AWG 23, 1000MHz [63€ les 100 mètres chez Amazon](https://www.amazon.fr/gp/product/B01L4664N0).
 
 Et les mètres défilent vite ; j'en suis à 150 mètres de cable tirés dans la maison.
+
+## utiliser un seul cable pour deux fonctions:
+
+Un cable est donc composé de 4 paires de fils. Cest 4 paires sont requises quand on veut une connexion réseau d'1Gb/sec (soit environ 125 méga octets par seconde, un octet étant composé de 8 bits), voir 10GB/sec.
+**Si on se restreint à une connectivité de 100Mb/s (soit 12 Mo/sec), 2 paires sont suffisantes sur les 4.**
+
+Pour connecter un ordinateur ou un point d'accès WiFi au réseau, avoir 1Gb/s ou plus est nécessaire pour être confortable. Mais ce n'est pas le cas de certains périphériques, comme par exemple pour les caméras, voir d'une box TV qui se satisferont pleinement de quelques (dizaines de) Mb/s.
+Quand on est en rénovation et qu'on est limité par la place disponible dans les gaines pour tirer des câbles réseau, il devient alors intéressant d'utiliser les 4 paires d'un cable non plus pour une seule prise réseau, mais pour:
+- une prise réseau 100Mb/s (2 paires) + une seconde prise réseau 100Mb/s (2 autres paires)
+- une prise réseau 100Mb/s (2 paires) + une ou deux paires pour faire transiter du courant pour alimenter un périphérique.
+
+
+## utiliser un cable pour y faire passer des données et du courant
+
+Le fait d'injecter du courant en plus de données dans un câble réseau est communément appelé du "Power over Ethernet", abrégé en PoE.
+
+Il existe deux grandes façons d'injecter du courant en plus des données dans un câble:
+- le PoE dit 'passif', qui utilise une partie des fils pour les données (2 paires), une autre partie pour le courant (souvent les 2 autres paires)
+
+    * avantage: peu couteux, on peut le faire avec de simples câbles adapateurs
+    * désavantage: limite les données à 100Mb/s ; chute de tension.
+
+- le PoE dit 'actif' qui utilise l'ensemble des fils à la fois pour le courant et les données, mixés ensembles
+
+    * avantage: on peut garder un débit à 1Gb/s
+    * désavantage: cela se fait avec des équipements PoE dédiés, plus chers.
+
+### le PoE passif 
+
+C'est l'usage idéal quand on veut par exemple brancher une caméra au réseau, et:
+- qu'on n'a pas de courant à proximité
+- et/ou qu'on veut alimenter la caméra depuis l'armoire réseau qui -elle- est équipée d'un onduleur pour résister aux coupures de courant.
+
+Il existe des adaptateurs tout faits et peu chers pour -d'un côté- injecter le courant et les données dans un seul câble et -à l'autre bout- re-séparer les données du courant. Le principe: 2 paires (les fils 1,2,4 et 6) sont utilisés pour les données (à 100Mb/s) et les deux autres paires servent à l'alimentation (par exemple les fils 4 et 5 pour le 'plus' et les fils 7 et 8 pour le 'moins'). Cette méthode est souvent appelée PoE (pour 'Power over Ethernet') passif
+
+![schema contenu cable ethernet](reseau/poe_passif_splitter_1.png)
+
+Un petit tour sur Aliexpress permet d'acheter ce genre d'adaptateur [pour environ 2€ la paire](https://www.aliexpress.com/wholesale?catId=0&initiative_id=SB_20190713053602&SearchText=ethernet+splitter).
+
+### Attention à la chute de tension
+
+La finesse des fils d'un cable réseau et donc leur résistance fera que la tensions (en volts) qu'on injecte d'un côté sera atténuée, et peut s'avérer insuffisante à l'autre bout. Ce phénomène s'appelle la 'chute de tension'.
+
+La méthode de calcul est la suivante: `U = R * I`, avec:
+- U = chute de tension en volts
+- R = résistance du câble, en fonction de sa longueur
+- I = intensité (en Ampères) consommée par le phériphérique
+
+Exemple concret:
+- longueur du câble: 30 mètres
+- alimentation via une seule paire de fils (un fil pour le moins, un fil pour le plus)
+- diamètre des fils: AWG 23, ce qui donne une résistance de 70,1 ohm/km (cf. paragraphe précédent).
+- alimentation d'une caméra: 12 volts, 1.5 ampères.
+
+Avec 30 mètres de cable AWG23, on a donc une résistance de 70.1 * 0.030 = 2.1 volt pour chaque ampère consommé par la caméra. La chute de tension totale sera donc de 2.1 * 1.5 = 3.15 volts. Donc **si vous injectez du 12 Volts en entrée vous ne récupérerez que 8.85 volts au niveau de la caméra, ce qui sera probablement en dehors de sa plage de tolérance, et elle ne fonctionnera pas**. Vous devrez alors:
+
+- soit utiliser un cable avec des fils de plus forte section (AWG 22, ...)
+- soit utiliser non pas une seule paire de fils, mais deux (cas des adaptateurs ci-dessus)
+- soit injecter 15 volts au lieu de 12 volts en entrée pour récupérer 12 volts en sortie.
+
+### le PoE actif
+
+Elle répond à la norme 802.3, et existe en plusieurs déclinaisons:
+- le 802.3af, dit PoE
+- le 802.3a**t**, dit PoE **plus**
+
+Vous trouverez dans le commerce:
+- des switch réseau capable d'injecter du courant directement dans les prises réseau
+- des périphériques réseau capables de s'alimenter via PoE: caméras, points d'accès WiFi, etc...
+
+Je n'ai pas utilisé cette techno dans mon cas, essentiellement pour une question de complexité, de souplesse et de coût. Je vous renvoie vers wikipédia pour plus dinformations: [power over ethernet](https://fr.wikipedia.org/wiki/Alimentation_%C3%A9lectrique_par_c%C3%A2ble_Ethernet)

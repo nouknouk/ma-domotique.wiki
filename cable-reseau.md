@@ -52,8 +52,17 @@ Quand on est en rénovation et qu'on est limité par la place disponible dans le
 - une prise réseau 100Mb/s (2 paires) + une seconde prise réseau 100Mb/s (2 autres paires)
 - une prise réseau 100Mb/s (2 paires) + une ou deux paires pour faire transiter du courant pour alimenter un périphérique.
 
+## un seul cable pour 2 x données
 
-## utiliser un cable pour y faire passer des données et du courant
+Comme dit précédemment, on peut séparer les 4 paires d'un câble ethernet pour deux prises réseau (2 x 2 paires), en acceptant que chacune d'elle sera limitée à un débit de 100Mb/s (environ 12Mo/s).
+
+C'est particulièrement pratique quand vous désirez installer plusieurs prises réseau à un endroit mais que vous n'avez qu'une gaine disponible pour faire passer un unique cable.
+
+Il existe des adaptateurs simple et très bon marchés pour faire ce genre de 'split' ; on en trouve pour une poingée d'euros chez Amazon ou Aliexpress, et sous différentes formes:
+
+![schema contenu cable ethernet](reseau/ethernet_splitter_1.png) ![schema contenu cable ethernet](reseau/ethernet_splitter_2.png)
+
+## un seul cable pour données + courant
 
 Le fait d'injecter du courant en plus de données dans un câble réseau est communément appelé du "Power over Ethernet", abrégé en PoE.
 

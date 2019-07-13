@@ -9,7 +9,7 @@ __Cette documentation est en cours de rédaction ; les parties documentées pré
 ### Le coeur IT de la maison: le réseau informatique
 
 * [armoire réseau, box internet, switch, serveurs et autres petits trucs](armoire-réseau)
-* câbler la maison avec du câble réseau
+* [câbler la maison avec du câble réseau](cable-reseau)
 * alimenter des périphériques via le câble réseau
 * [les caméras IP](cameras)
 

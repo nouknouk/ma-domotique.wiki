@@ -26,12 +26,12 @@ Par ordre croissant de qualité de blindage, on a:
 La section des fils dans un cable réseau est le plus souvent exprimée au moyen de l'unité AWG suivi d'un nombre, par exemple `AWG 24`. Cette unité est un peu particulière, car plus le nombre est petit, plus le cable est gros, et donc mieux c'est.
 
 - **AWG 20**: diamètre: 0,8120mm ; résistance: 34,5 ohm.km
-- **AWG 21**: diamètre: 0,7230mm ; résistance: 44,0
-- **AWG 22**: diamètre: 0,6440mm ; résistance: 54,8
-- **AWG 23**: diamètre: 0,5730mm ; résistance: 70,1
-- **AWG 24**: diamètre: 0,5110mm ; résistance: 89,2
-- **AWG 25**: diamètre: 0,4550mm ; résistance: 111,0
-- **AWG 26**: diamètre: 0,4050mm ; résistance: 146,0
+- **AWG 21**: diamètre: 0,7230mm ; résistance: 44,0 ohm.km
+- **AWG 22**: diamètre: 0,6440mm ; résistance: 54,8 ohm.km
+- **AWG 23**: diamètre: 0,5730mm ; résistance: 70,1 ohm.km
+- **AWG 24**: diamètre: 0,5110mm ; résistance: 89,2 ohm.km
+- **AWG 25**: diamètre: 0,4550mm ; résistance: 111,0 ohm.km
+- **AWG 26**: diamètre: 0,4050mm ; résistance: 146,0 ohm.km
 
 Le diamètre est d'autant plus important si vous envisagez d'utiliser les cables pour faire transiter non seulement des données sur le réseau, mais en profiter aussi pour alimenter certains objects (point d'accès wifi, caméra, ...)
 A ce titre, prendre de l'AWG 23 me semble être un minimum.

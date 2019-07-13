@@ -16,7 +16,7 @@ Par ordre croissant de qualité de blindage, on a:
 * UTP (ou U / UTP) Aucun blindage. C'est l'équivalent du bon vieux câble téléphonique **déconseillé**
 * FTP (ou F / UTP) Blindage de la gaine par une feuille d'aluminium, sans blindage individuel de chaque paire; c'est **le plus répandu** mais ses capacités restent limitées à des transfers de 1Gb/s (soit 120Mo / sec) ; on parle de _cat 5_ ou _cat 5e_ ; il ne sera pas éligible au 10Gb/s.
 * STP (ou U / FTP) Chaque paire de fil est blindée par une feuille d'aluminium, mais pas de blindage global de la gaine.
-* SFTP (ou S / FTP, ou SSTP) chaque paire de fil est blindée par une feuille d'aluminium, et la gaine est blindée par une tresse de filaments. On rentre dans les câbles éligibles dit de cat 7 et éligibles au 10Gb/s (soit 1.2Go / sec) ; c'est l'avenir.
+* SFTP (ou S / FTP, ou SSTP) chaque paire de fil est blindée par une feuille d'aluminium, et la gaine est blindée par une tresse de filaments. **On rentre dans les câbles éligibles dit de cat 7 et éligibles au 10Gb/s** (soit 1.2Go / sec) ; c'est l'avenir.
 
 * FFTP (ou F / FTP): chaque paire de fil est blindée par une feuille d'aluminium, et la gaine aussi est blindée par une feuille d'aluminium ; c'est le top.
 

@@ -42,6 +42,9 @@ Personellement, j'ai opté pour du câble catégorie 7, S/FTP en AWG 23, 1000MHz
 
 Et les mètres défilent vite ; j'en suis à 150 mètres de cable tirés dans la maison.
 
+
+![touret_cable_ethernet](reseau/touret_cable_ethernet.png)
+
 ## utiliser un seul cable pour deux fonctions:
 
 Un cable est donc composé de 4 paires de fils. Cest 4 paires sont requises quand on veut une connexion réseau d'1Gb/sec (soit environ 125 méga octets par seconde, un octet étant composé de 8 bits), voir 10GB/sec.
@@ -121,3 +124,18 @@ Vous trouverez dans le commerce:
 - des périphériques réseau capables de s'alimenter via PoE: caméras, points d'accès WiFi, etc...
 
 Je n'ai pas utilisé cette techno dans mon cas, essentiellement pour une question de complexité, de souplesse et de coût. Je vous renvoie vers wikipédia pour plus dinformations: [power over ethernet](https://fr.wikipedia.org/wiki/Alimentation_%C3%A9lectrique_par_c%C3%A2ble_Ethernet)
+
+## installer le cable et mettre des prises
+
+Une fois le cable tiré dans la gaine, il faut lui fixer des prises à chaque extrémité.
+Un conseil: ne mettez que des prises femelles à chaque bout de votre cable ; c'est la règle. Quand vous avez besoin d'une prise mâle, vous utilisez un câble (on dit une jarretière) mâle - mâle.
+
+### l'équipement nécessaire:
+
+- des prises (femelles donc): je vous conseille les Keystone de la marque Digitus ; elles ont un format standard qui permet d'avoir un panneau alignant toutes ses prise dans l'armoire réseau. Ca coûte de 5 à 10 euros la prise.
+
+![digitus_keystone](reseau/digitus_keystone.png)
+
+- un testeur de cable réseau: c'est un appareil tout simple qui se sépare en deux parties: on branche la première d'un côté du cable, le seconde à l'autre bout et le testeur va envoyer un peu de courant sur chaque fil les uns après les autres ; si le courant passe, la lumière correspondante s'allume. C'est un outil ***indispensable** quand on cable des prises pour s'assurer qu'on na pas fait d'erreur de cablage et que les connexions sont dénuées de tout faux contact. Ca coûte [dans les 8 euros sur Amazon ](https://www.amazon.fr/Incutex-Testeur-c%C3%A2ble-r%C3%A9seau-t%C3%A9l%C3%A9phonique/dp/B009FXPB3O/ref=sr_1_16?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=testeur+rj45&qid=1563027702&s=gateway&sr=8-16).
+
+![digitus_keystone](reseau/testeur_rj45.png)

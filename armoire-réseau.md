@@ -58,7 +58,7 @@ Si on n'a pas d'IP fixe, on a évidemment d'autres solutions paliatives (cf. les
 
 ## l'arrivée fibre
 
-Le boitier d'arrivée de la fibre optique de la maison se situe près du tableau électrique. J'ai tiré une gaine, dédiée à la fibre entre le boitier fibre et l'emplacement de l'armoire réseau.
+Le boitier d'arrivée de la fibre optique de la maison se situe près du tableau électrique. J'ai tiré une gaine dédiée à la fibre entre le boitier fibre et l'emplacement de l'armoire réseau (gaine de 20mm minimum, pour que les prises optiques, déjà serties, puissent passer dedans quand on tire la fibre).
 
 Entre ce boitier et la box internet située dans l'armoire réseau, j'ai donc installé une fibre (on appelle ça une 'jarretière' de 10 mètres ; 
 

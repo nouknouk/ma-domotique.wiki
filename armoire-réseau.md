@@ -95,15 +95,13 @@ Plus d'infos [ici](serveur_domotique)
 
 ## le cable réseau:
 
-Bobine 100 m Gigabit cuivre, sans halogène Câble Ethernet Cat 7 1000 MHz ; [63€ les 100 mètres chez Amazon](https://www.amazon.fr/gp/product/B01L4664N0)
+Il servira à connecter l'ensemble de vos équipements informatiques de la maison.
+En un mot comme en 100: prenez du bon câble. 
 
-En un mot comme en 100: prenez du bon câble. Les facteurs importants sont:
-* la section des fils qui le composent, notés an AWG (plus l'AWG est petit plus le fil est gros, donc mieux c'est)
-* le type blindage 
+Le câble réseau peut également servir à alimenter les périphériques que vous voulez connecter. D'une part cela permet d'alimenter des périphériques où il n'y a pas de courant disponible à proximité (par exemple une caméra installé sous le toit) ; d'autre part si l'alimentation est faite depuis votre armoire réseau et que celle-ci dispose d'un onduler, cela permet d'avoir des pariphériques qui continuent de fonctionner même en cas de coupure de courant.
 
-Certains câbles supportent de hautes fréquences, permettant d'y faire passer le signal TNT (<= 900Mhz), voir satellite (<=3GHz) ; le miens est éligible TNT à priori, je n'ai pas eu (encore) l'occasion de tester.
+Plus d'informations sont disponible sur la page: [câble réseau](cable-reseau)
 
-Et les mètres défilent vite ; j'en suis à 150 mètres de cable tirés dans la maison.
 
 # photos
 

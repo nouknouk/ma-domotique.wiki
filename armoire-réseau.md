@@ -73,6 +73,8 @@ Il existe différents types de prises ; dans mon cas (abonnement Free Fibre, dé
 
 ## l'onduleur (APC UPS BX950U-FR)
 
+![onduleur](img/onduleur_apc_950va.png)
+
 Il dispose d'une batterie et permet de garantir le fonctionnement de l'installation même en cas de coupure de courant. En particulier:
 
 * le serveur domotique qui pourra prendre des décisions si la coupure s'éternise
@@ -92,6 +94,8 @@ Il dispose d'une batterie et permet de garantir le fonctionnement de l'installat
 
 ## le switch (TP-Link TL-SG1016DE)
 
+![switch_tp_link](img/switch_tp_link.jpg)
+
  * 16 ports, parce qu'on a (très) vite fait d'avoir un besoin supérieur à ce qu'on avait prévu au départ.
 
  * administrable: permet de créer des VLANs, soit des sous-réseaux parfaitements étanches les des autres pour garantir la sécurité des équipements critiques de la domotique. Ainsi les équipements critiques (caméra, serveur domotique, etc...) peuvent se situer sur un sous réseau en totale autarcie
@@ -99,6 +103,8 @@ Il dispose d'une batterie et permet de garantir le fonctionnement de l'installat
  * ce switch n'est pas PoE (aka. power over ethernet): j'ai bien certains périphériques qui sont alimentés via les câbles réseau (caméras, borne WiFi), mais je le fais par une méthode plus simple, plus souple et beaucoup moins coûteuse en réutilisant une partie des fils des cables pour y injecter l'alimentation.
 
 ## le serveur domotique (Z83II):
+
+![serveur domotique z83ii](img/z83ii.jpg)
 
 C'est un mini-serveur à base de processur Intel Atom z8350. Il:
 * gère tout le(s) logiciel(s) de domotique
@@ -110,6 +116,8 @@ Plus d'infos [ici](serveur_domotique)
 
 ## le cable réseau:
 
+[toure cable ethernet](reseau/touret_cable_ethernet.png)
+
 Il servira à connecter l'ensemble de vos équipements informatiques de la maison.
 En un mot comme en 100: prenez du bon câble. 
 
@@ -119,13 +127,13 @@ Plus d'informations sont disponible sur la page: [câble réseau](cable-reseau)
 
 ## le point d'accès WiFi:
 
+![xiaomi mi router 3](reseau/mi_router_3.png)
+
 Les box internet proposées par les fournisseurs d'accès proposent désormais toutes une fonctionnalité de point d'acès WiFi. Mais dans le cadre d'une installation de la box dans une armoire réseau, cette fonctionnalité ne suffit plus. En effet:
 - l'armoire réseau sera installée idéalement dans un endroit en dehors des pièces de vie, pour éviter les nuisances sonores et pour être là où partent les câbles réseaux (et autre) qui partent vers les différentes pièces de la maison. Cette situation excentrée ne sera pas idéale en terme de portée du signal WiFi.
 - une armoire réseau est une boite métallique ; selon le principe de la Cage de Faraday, enfermer sa box dedans c'est s'assurer que les ondes auront beaucoup de mal à sortir de ladite boite, et donc la portée du réseau sera plus que médiocre.
 
 La solution est donc d'avoir un point d'accès WiFi séparé, en remplacement du WiFi proposé par la box.
-
-![xiaomi mi router 3](reseau/mi_router_3.png)
 
 J'ai opté pour un routeur WiFi [Xiaomi Mi router 3](https://www.amazon.fr/Xiaomi-xirouter3-Routeur-128-Go-couleur/dp/B074GYTSKB/ref=sr_1_4?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=xiaomi+mi+router&qid=1563100066&s=gateway&sr=8-4), mais de nombreuses marques proposent différents modèles en fonction des besoins.
 

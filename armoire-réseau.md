@@ -116,7 +116,7 @@ Plus d'infos [ici](serveur_domotique)
 
 ## le cable réseau:
 
-[toure cable ethernet](reseau/touret_cable_ethernet.png)
+![touret cable ethernet](reseau/touret_cable_ethernet.png)
 
 Il servira à connecter l'ensemble de vos équipements informatiques de la maison.
 En un mot comme en 100: prenez du bon câble. 
@@ -143,7 +143,7 @@ Cerise sur le gâteau: non seulement la routeur est connecté à l'armoire via l
 # photos
 
 ### L'armoire réseau installée dans la buanderie
-On voit sur le côté l'écran d'appoint qui sert pour une réinstallation ou en case de souci tel que je n'arriverais pas à accéder à une machine depuis le réseau.
+On voit sur le côté l'écran d'appoint qui sert pour une réinstallation ou en cas de souci tel que je n'arriverais pas à accéder à une machine depuis le réseau.
 
 ![vue générale de l'armoire réseau](reseau/armoire_reseau_vue_generale.jpg)
 

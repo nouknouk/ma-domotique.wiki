@@ -24,9 +24,6 @@ Par ordre croissant de qualité de blindage, on a:
 ## quelle section des fils ?
 
 La section des fils dans un cable réseau est le plus souvent exprimée au moyen de l'unité AWG suivi d'un nombre, par exemple `AWG 24`. Cette unité est un peu particulière, car plus le nombre est petit, plus le cable est gros, et donc mieux c'est.
-
-- **AWG 20**: diamètre: 0,8120mm ; résistance: 34,5 ohm/km
-- **AWG 21**: diamètre: 0,7230mm ; résistance: 44,0 ohm/km
 - **AWG 22**: diamètre: 0,6440mm ; résistance: 54,8 ohm/km
 - **AWG 23**: diamètre: 0,5730mm ; résistance: 70,1 ohm/km
 - **AWG 24**: diamètre: 0,5110mm ; résistance: 89,2 ohm/km

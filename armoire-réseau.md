@@ -56,6 +56,21 @@ Chez moi, je roule avec Free. Chacun a évidemment ses préférences et tous les
 Un point en faveur de Free néanmoins: c'est le seul fournisseur à ma connaissance qui permet d'avoir une adresse IP fixe ; c'est particulièrement utile quand on veut pouvoir accéder à distance à sa maison (et c'est un peu la base de la domotique).
 Si on n'a pas d'IP fixe, on a évidemment d'autres solutions paliatives (cf. les 'DNS dynamiques') mais c'est moins pratique et moins robuste à mon goût.
 
+## l'arrivée fibre
+
+Le boitier d'arrivée de la fibre optique de la maison se situe près du tableau électrique. J'ai tiré une gaine, dédiée à la fibre entre le boitier fibre et l'emplacement de l'armoire réseau.
+
+Entre ce boitier et la box internet située dans l'armoire réseau, j'ai donc installé une fibre (on appelle ça une 'jarretière' de 10 mètres ; 
+
+![jarretière fibre](reseau/point_optique.jpg)
+- en 1: l'arrivée de la fibre depuis la rue
+- en 2: le départ de la jarretière vers l'armoire réseau
+
+Il existe différents types de prises ; dans mon cas (abonnement Free Fibre, déploiement de la zone faite par Orange), le cable est du type [SC/PC SC/APC simplex monomode 9/125](https://www.amazon.fr/gp/product/B00PX10ESO/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1), environ 20€ chez Amazon.
+
+![jarretière fibre](reseau/jarretiere_fibre.png)
+
+
 ## l'onduleur (APC UPS BX950U-FR)
 
 Il dispose d'une batterie et permet de garantir le fonctionnement de l'installation même en cas de coupure de courant. En particulier:
@@ -98,10 +113,24 @@ Plus d'infos [ici](serveur_domotique)
 Il servira à connecter l'ensemble de vos équipements informatiques de la maison.
 En un mot comme en 100: prenez du bon câble. 
 
-Le câble réseau peut également servir à alimenter les périphériques que vous voulez connecter. D'une part cela permet d'alimenter des périphériques où il n'y a pas de courant disponible à proximité (par exemple une caméra installé sous le toit) ; d'autre part si l'alimentation est faite depuis votre armoire réseau et que celle-ci dispose d'un onduler, cela permet d'avoir des pariphériques qui continuent de fonctionner même en cas de coupure de courant.
+Le câble réseau peut également servir à alimenter les périphériques que vous voulez connecter. D'une part cela permet d'alimenter des périphériques où il n'y a pas de courant disponible à proximité (par exemple une caméra installé sous le toit) ; d'autre part si l'alimentation est faite depuis votre armoire réseau et que celle-ci dispose d'un onduler, cela permet d'avoir des périphériques qui continuent de fonctionner même en cas de coupure de courant.
 
 Plus d'informations sont disponible sur la page: [câble réseau](cable-reseau)
 
+## le point d'accès WiFi:
+
+Les box internet proposées par les fournisseurs d'accès proposent désormais toutes une fonctionnalité de point d'acès WiFi. Mais dans le cadre d'une installation de la box dans une armoire réseau, cette fonctionnalité ne suffit plus. En effet:
+- l'armoire réseau sera installée idéalement dans un endroit en dehors des pièces de vie, pour éviter les nuisances sonores et pour être là où partent les câbles réseaux (et autre) qui partent vers les différentes pièces de la maison. Cette situation excentrée ne sera pas idéale en terme de portée du signal WiFi.
+- une armoire réseau est une boite métallique ; selon le principe de la Cage de Faraday, enfermer sa box dedans c'est s'assurer que les ondes auront beaucoup de mal à sortir de ladite boite, et donc la portée du réseau sera plus que médiocre.
+
+La solution est donc d'avoir un point d'accès WiFi séparé, en remplacement du WiFi proposé par la box.
+
+![xiaomi mi router 3](reseau/mi_router_3.png)
+
+J'ai opté pour un routeur WiFi [Xiaomi Mi router 3](https://www.amazon.fr/Xiaomi-xirouter3-Routeur-128-Go-couleur/dp/B074GYTSKB/ref=sr_1_4?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=xiaomi+mi+router&qid=1563100066&s=gateway&sr=8-4), mais de nombreuses marques proposent différents modèles en fonction des besoins.
+
+Ce routeur est installé chez moi dans l'entrée de la maison, et l'ancienne prise murale pour le téléphone a été remplacée par un (en fait deux) câble réseau + prise RJ45 qui retourne(nt) vers l'armoire réseau. 
+Cerise sur le gâteau: non seulement la routeur est connecté à l'armoire via le câble réseau, mais son alimentation également ; cela m'assure que même en cas de coupure de courant, l'onduleur de l'armoire réseau prendra le relais, et le réseau WiFi restera opérationnel.
 
 # photos
 

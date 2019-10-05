@@ -144,8 +144,7 @@ Cerise sur le gâteau: non seulement la routeur est connecté à l'armoire via l
 
 ### L'armoire réseau installée dans la buanderie
 
-Dans mon caas, je voulais installer l'armoire sur un mur où passaient déjà le réseau de tuyaux du chauffage central.
-Il a donc fallu fabriquer un support sur mesure en métal pour "décoller" l'armoire d'une quinzaine de cm du mur.
+Je voulais installer l'armoire sur un mur où passaient déjà le réseau de tuyaux du chauffage central. Il a donc fallu fabriquer un support sur mesure en métal pour "décoller" l'armoire d'une quinzaine de cm du mur (merci papa !)
 
 ![plan 3d support armoire réseau](img/plan_support_armoire_3d.png)
 

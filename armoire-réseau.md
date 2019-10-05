@@ -155,6 +155,9 @@ Son intégration sur le mur:
 
 Le résultat une fois installé:
 
+![vue générale de l'armoire réseau](img/armoire_vue_generale.jpg)
+
+En détail:
 ![vue générale de l'armoire réseau](reseau/armoire_reseau_vue_generale.jpg)
 
 On voit sur le côté l'écran d'appoint qui sert pour une réinstallation ou en cas de souci tel que je n'arriverais pas à accéder à une machine depuis le réseau.

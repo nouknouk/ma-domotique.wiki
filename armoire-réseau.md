@@ -143,9 +143,21 @@ Cerise sur le gâteau: non seulement la routeur est connecté à l'armoire via l
 # photos
 
 ### L'armoire réseau installée dans la buanderie
-On voit sur le côté l'écran d'appoint qui sert pour une réinstallation ou en cas de souci tel que je n'arriverais pas à accéder à une machine depuis le réseau.
+
+Dans mon caas, je voulais installer l'armoire sur un mur où passaient déjà le réseau de tuyaux du chauffage central.
+Il a donc fallu fabriquer un support sur mesure en métal pour "décoller" l'armoire d'une quinzaine de cm du mur.
+
+![plan 3d support armoire réseau](img/plan_support_armoire_3d.png)
+
+Son intégration sur le mur:
+
+![plan 3d support armoire réseau](img/plan_support_armoire_dans_environnement.jpg)
+
+Le résultat une fois installé:
 
 ![vue générale de l'armoire réseau](reseau/armoire_reseau_vue_generale.jpg)
+
+On voit sur le côté l'écran d'appoint qui sert pour une réinstallation ou en cas de souci tel que je n'arriverais pas à accéder à une machine depuis le réseau.
 
 ### Le départ des cables ethernet 
 Ils partent de l'armoire réseau (haut de la photo) vers le vide sanitaire (mur)

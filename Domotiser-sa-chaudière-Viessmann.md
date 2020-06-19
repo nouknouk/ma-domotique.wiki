@@ -25,7 +25,7 @@ Exemple pour un montage avec un ESP32:
 
 Les LEDs infrarouges sont des modèles particuliers (longueur d'onde, ...).
 - SFH 309 FA pour le récepteur
-- SFH 487**-2** pour l'émetteur : **produit en fin de vie, difficilement trouvable ; semble pouvoir être remplacé par un Vishay TSHA4401**
+- SFH 487 **- 2** pour l'émetteur : **produit en fin de vie, difficilement trouvable ; semble pouvoir être remplacé par un Vishay TSHA4401**
 
 https://github.com/openv/openv/wiki/Die-Optolink-Schnittstelle
 

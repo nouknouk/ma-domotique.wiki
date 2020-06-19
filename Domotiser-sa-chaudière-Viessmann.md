@@ -1,13 +1,7 @@
 
 Projet en cours d'étude.
 
-### documentation
-- point de départ: Forum Domoticz: https://easydomoticz.com/forum/viewtopic.php?f=17&t=1955
-- infos techniques [openv Wiki](https://github.com/openv/openv/wiki) sur GitHub:
-    * les différentes protocoles
-    * les montages hardware
-
-### Le principe:
+## Le principe:
 
 Les chaudières Viessmann ont (parfois derrière un cache) deux LEDs 'classiques', qui contiennent également un émetteur et un récepteur infra-rouge. Ces deux LEDs IR sont une interface série permettant aux chauffagiste de dialoguer avec la chaudière 
 - pour récupérer des informations (dont certaines vont dans le détail)
@@ -34,11 +28,13 @@ Exemples:
 - Risque de gel, 
 - etc...
 
+## documentation
+- point de départ: Forum Domoticz: https://easydomoticz.com/forum/viewtopic.php?f=17&t=1955
+- infos techniques [openv Wiki](https://github.com/openv/openv/wiki) sur GitHub:
+    * les différentes protocoles
+    * les montages hardware
 
-Exemple pour un montage avec un ESP32:
-![Exemple montage ESP32](https://raw.githubusercontent.com/wiki/openv/openv/files/vito-esp32_Steckplatine.png)
-
-### solutions hardware pour fabriquer le modem:
+## solutions hardware pour fabriquer le modem:
 
 Les LEDs infrarouges sont des modèles particuliers (longueur d'onde, ...).
 - SFH 309 FA pour le récepteur
@@ -46,13 +42,16 @@ Les LEDs infrarouges sont des modèles particuliers (longueur d'onde, ...).
 
 https://github.com/openv/openv/wiki/Die-Optolink-Schnittstelle
 
-### le protocole
+Exemple pour un montage avec un ESP32:
+![Exemple montage ESP32](https://raw.githubusercontent.com/wiki/openv/openv/files/vito-esp32_Steckplatine.png)
+
+## le protocole
 
 [Différents protocoles](https://github.com/openv/openv/wiki/Protokolle) en fonction du modèle de chaudière: GW, KW1, KW2, 300.
 Le protocole dépend du modèle de chaudière.
 
 
-#### les modèles de chaudières
+## les modèles de chaudières
 
 doc: https://github.com/openv/openv/wiki/Ger%C3%A4te
 
@@ -72,7 +71,7 @@ Les adresses et le protocole diffèrent selon l'appareil.
 
 forme, contenu des trames, etc...: https://github.com/openv/openv/wiki/Protokolle
 
-#### Protocole KW
+### Le protocole KW
 
 Ce protocole est pris en charge par les commandes Vitotronic de la série KW. Il est similaire à l'ancien protocole GWG, mais prend également en charge les adresses d'une longueur de 2 octets.
 

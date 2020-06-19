@@ -11,7 +11,7 @@ Les chaudières Viessmann ont (parfois derrière un cache) deux LEDs 'classiques
 
 Au moyen d'un montage électronique simple, composé de deux LEDs infrarouges (éméteur/récepteur), on peut fabriquer un 'modem' qui permettra de dialoguer avec la chaudière (dans les deux sens).
 
-La liste des valeurs et commandes disponibles dépend de la chaudière, mais ça peut aller loin dans le détail (c'est prévu à la base pour les chauffagistes). Exemples:
+La liste des valeurs et commandes disponibles dépend de la chaudière, mais ça peut aller loin dans le détail (logique: c'est prévu pour les chauffagistes). Exemples:
 
 - Température extérieure, chaudière, du réservoir de stockage, de départ, de retour, des gaz d'échappement, ...
 - Niveau actuel, performance actuelle, Panne du brûleur, Le brûleur démarre

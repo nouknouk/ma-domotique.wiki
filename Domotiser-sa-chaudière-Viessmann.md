@@ -100,7 +100,7 @@ Réglez le circuit de chauffage A1 en mode économie (V200KW2)
 
 #### liste des valeurs
 
-Pour chaque protocole + modèle de chaudière, on a une liste des valeurs qu'on peut récupérer / (actions qu'on peut) définir
+Pour chaque protocole + modèle de chaudière, on a une liste des valeurs qu'on peut récupérer et des commandes qu'on peut exécuter.
 
 doc: https://github.com/openv/openv/wiki/Adressen
 

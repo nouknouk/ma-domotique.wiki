@@ -1,4 +1,3 @@
-# Domotiser sa chaudière Viessmann
 
 Projet en cours d'étude.
 

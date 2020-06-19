@@ -16,8 +16,8 @@ Les chaudières Viessmann ont (parfois derrière un cache) deux LEDs 'classiques
 
 ![LEDs interface IR viessmann](https://raw.githubusercontent.com/wiki/openv/openv/files/optolink_hzg.jpg)
 
-Au moyen d'un montage électronique simple, avec deux LEDs infrarouges (éméteur/récepteur), on peut fabriquer un 'modem' simple qui permettra d'émettre et de recevoir des trames de données.
-Le montage électronique est très simple (deux LEDs quelques résistances, un transistor), peu couteux (quelques euros) et s'adapte parfaitement sur un raspberry, un ESP, Arduino, etc...
+Au moyen d'un montage électronique, composé de deux LEDs infrarouges (éméteur/récepteur), on peut fabriquer un 'modem' qui permettra de dialoguer avec la chaudière (dans les deux sens).
+Le montage électronique est très simple (deux LEDs quelques résistances, un transistor), peu coûteux (quelques euros) et s'adapte parfaitement sur un raspberry, un ESP, Arduino, etc...
 
 Exemple pour un montage avec un ESP32:
 ![Exemple montage ESP32](https://raw.githubusercontent.com/wiki/openv/openv/files/vito-esp32_Steckplatine.png)
@@ -26,7 +26,7 @@ Exemple pour un montage avec un ESP32:
 
 Les LEDs infrarouges sont des modèles particuliers (longueur d'onde, ...).
 - SFH 309 FA pour le récepteur
-- SFH 487**-2** pour l'émetteur : produit en fin de vie, difficile à trouver ; à remplacer par un Vishay TSHA4401
+- SFH 487**-2** pour l'émetteur : **produit en fin de vie, difficilement trouvable ; semble pouvoir être remplacé par un Vishay TSHA4401**
 
 https://github.com/openv/openv/wiki/Die-Optolink-Schnittstelle
 

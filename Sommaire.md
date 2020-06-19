@@ -10,7 +10,7 @@ __Cette documentation est en cours de rédaction ; les parties documentées pré
 
 * [armoire réseau, box internet, switch, serveurs et autres petits trucs](armoire-réseau)
 * [câbler la maison avec du câble réseau](cable-reseau)
-* alimenter des périphériques via le câble réseau
+* [alimenter des périphériques via le câble réseau](power-over-ethernet)
 * [les caméras IP](cameras)
 
 ### Les travaux pour rénover et domotiser la maison

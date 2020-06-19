@@ -15,7 +15,7 @@ La liste des valeurs et commandes disponibles dépend de la chaudière, mais ça
 
 - Température extérieure, chaudière, du réservoir de stockage, de départ, de retour, des gaz d'échappement, ...
 - Niveau actuel, performance actuelle, Panne du brûleur, Le brûleur démarre
-- Consommation d'essence, Heures de fonctionnement
+- Consommation de gaz, Heures de fonctionnement
 - Pompe de charge du réservoir de stockage, Pompe de circulation
 - Position du mélangeur, du papillon
 - Performances réelles de l'usine

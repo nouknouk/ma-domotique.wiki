@@ -30,8 +30,8 @@ __Cette documentation est en cours de rédaction ; les parties documentées pré
 ### Domotisations 'sur mesure', DIY.
 
 * [domotisation de deux portes de garage](portes-de-garage-domotis%C3%A9es)
+* [domotiser sa chaudière Viessmann](Domotiser-sa-chaudière-Viessmann)
 * [alarmduino: deux sirènes domotisées à base d'arduino](alarmduino)
 * [un hack ikea de rangement de jouets avec LEDs domotisés](meuble_ikea)
 * [une matrice de LEDs pour afficher des infos](matrice_led_16x16)
 * [une boite pour l'imprimante 3D](imprimante_3d)
-* [domotiser sa chaudière Viessmann](Domotiser-sa-chaudière-Viessmann)

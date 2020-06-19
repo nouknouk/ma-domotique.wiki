@@ -9,12 +9,9 @@ Les chaudières Viessmann ont (parfois derrière un cache) deux LEDs 'classiques
 
 ![LEDs interface IR viessmann](https://raw.githubusercontent.com/wiki/openv/openv/files/optolink_hzg.jpg)
 
-Au moyen d'un montage électronique, composé de deux LEDs infrarouges (éméteur/récepteur), on peut fabriquer un 'modem' qui permettra de dialoguer avec la chaudière (dans les deux sens).
-
-Le montage électronique est très simple (deux LEDs quelques résistances, un transistor), peu coûteux (quelques euros) et s'adapte parfaitement sur un raspberry, un ESP, Arduino, etc...
+Au moyen d'un montage électronique simple, composé de deux LEDs infrarouges (éméteur/récepteur), on peut fabriquer un 'modem' qui permettra de dialoguer avec la chaudière (dans les deux sens).
 
 La liste des valeurs et commandes disponibles dépend de la chaudière, mais ça peut aller loin dans le détail. Exemples:
-Exemples:
 
 - Température extérieure, chaudière, du réservoir de stockage, de départ, de retour, des gaz d'échappement, ...
 - Niveau actuel, performance actuelle, Panne du brûleur, Le brûleur démarre

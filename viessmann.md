@@ -105,7 +105,7 @@ Pour chaque protocole + modèle de chaudière, on a une liste des valeurs qu'on 
 
 doc: https://github.com/openv/openv/wiki/Adressen
 
-## objectif (à vanir):
+## objectif (à terme):
 
 Avoir des remontées d'informations telles-que celles-ci (forum Domoticz)
 

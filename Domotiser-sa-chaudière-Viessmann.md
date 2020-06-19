@@ -21,18 +21,19 @@ Le montage électronique est très simple (deux LEDs quelques résistances, un t
 
 La liste des valeurs et commandes disponibles dépend de la chaudière, mais ça peut aller loin dans le détail. Exemples:
 Exemples:
-```
-Température extérieure, chaudière, du réservoir de stockage, de départ, de retour, des gaz d'échappement, ...
-Niveau actuel, performance actuelle, Panne du brûleur, Le brûleur démarre
-Consommation d'essence, Heures de fonctionnement
-Pompe de charge du réservoir de stockage, Pompe de circulation
-Position du mélangeur, du papillon
-Performances réelles de l'usine
-Mode de fonctionnement: Économie, Party mode, 
-Phase de chauffage par minuterie, Dégagement d'eau chaude, Pompe de circuit de chauffage
-Activation de la salle, Température cible de la pièce
-Risque de gel, etc...
-```
+
+- Température extérieure, chaudière, du réservoir de stockage, de départ, de retour, des gaz d'échappement, ...
+- Niveau actuel, performance actuelle, Panne du brûleur, Le brûleur démarre
+- Consommation d'essence, Heures de fonctionnement
+- Pompe de charge du réservoir de stockage, Pompe de circulation
+- Position du mélangeur, du papillon
+- Performances réelles de l'usine
+- Mode de fonctionnement: Économie, Party mode, 
+- Phase de chauffage par minuterie, Dégagement d'eau chaude, Pompe de circuit de chauffage
+- Activation de la salle, Température cible de la pièce
+- Risque de gel, 
+- etc...
+
 
 Exemple pour un montage avec un ESP32:
 ![Exemple montage ESP32](https://raw.githubusercontent.com/wiki/openv/openv/files/vito-esp32_Steckplatine.png)

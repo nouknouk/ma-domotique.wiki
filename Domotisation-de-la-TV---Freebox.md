@@ -97,6 +97,7 @@ Le résultat est fonctionnel, mais il a plusieurs désavantages:
 
 # domotisation version 2 (en cours)
 
+- Suppression du boitier Freebox TV (donc 15 Watts d'économie 24h/24) et remplacement par une simple antenne TNT (intérieure) branchée en direct sur la TV
+
 - Remplacement du protocole TV Sony IRCC-IP par le protocole SSIP qui permettra un vrai dialogue **dans les deux sens** avec la TV
 
-- Suppression du boitier Freebox TV (donc 15 Watts d'économie 24h/24) et remplacement par une simple antenne TNT.

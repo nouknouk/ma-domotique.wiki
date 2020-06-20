@@ -19,7 +19,7 @@ A titre personnel, je trouve cela totalement inadmissible: on parle d'une consom
 
 TV + Freebox en veille totalisent 40 Watts de consommation 24h/24. C'est près d'un kW de courant par jour, 350kW par an et donc 40€ par an de facture EDF ... pour rien.
 
-## réduire la consommation
+### réduire la consommation
 
 Une première étape a consisté à ajouter les équipements du secteur via la prise zwave de façon automatisée:
 
@@ -29,11 +29,15 @@ Une première étape a consisté à ajouter les équipements du secteur via la p
 
 Cette simple adaptation permet déjà d'économiser environ 8h par jour de consommation en veille, et récupérer un tiers de la consommation inutile des équipements.
 
+La seconde étape consiste à supprimer la Freebox TV (cf. _domotisation version 2_ ci-après).
+
+
 # lecture/lancement de vidéos (chromecast)
 
 N'importe quel équipement connecté au réseau de la maison peut envoyer un flux vidéo Chromecast sur la TV. Un smartphone sous Android connecté en WiFi peut 'pousser' une vidéo youtube en deux clicss par exemple.
 
 Afin d'intégrer la TV dans mon système domotique et pouvoir lui faire lire automatiquement un flux vidéo, j'utilise la librairie (nodeJs) [castv2-client](https://github.com/thibauts/node-castv2-client#readme). Elle propose la même fonctionnalité, 
+
 
 # pilotage / domotisation
 
@@ -72,10 +76,10 @@ Une de ces APIs `http://hd1.freebox.fr/pub/remote_control` permet d'envoyer des 
 
 Comme pour d'autres scénarios de la maison, l'assistant Google Home Mini est configuré via IFTTT pour émettre une reqûete HTTP quand une phase commence par certain mots clefs: `allume ...`, `éteins ...`, `ouvre ...`, `ferme ...`.
 
-Le reste de la phrase est convertit en texte et transmis dans le corps de la reqûete que reçois mon écosystème.
+Le reste de la phrase est convertit en texte et transmis dans le corps de la reqûete que reçoit mon écosystème.
 Un script décortique la phrase reçue et fait les actions correspondantes (`allume le salon`, `ouvre le volet de la cuisine`, ...)
 
-J'ai ajouté le mot clef `tv ...` dans IFTTT qui permet de recevoir les reqûetes correspondants et lancer des séquences à la TV (pou l'allumer) puis à la Freebox (allumage, choix de chaîne) en fonction de la phase reçue (exemple: `télévision, mets la chaîne france 2`)
+J'ai ajouté le mot clef `télévision ...` dans IFTTT qui permet de recevoir les reqûetes correspondants et lancer des séquences à la TV (pou l'allumer) puis à la Freebox (allumage, choix de chaîne) en fonction de la phase reçue (exemple: `télévision, mets la chaîne france 2`)
 
 # domotisation version 1
 
@@ -101,3 +105,11 @@ Le résultat est fonctionnel, mais il a plusieurs désavantages:
 
 - Remplacement du protocole TV Sony IRCC-IP par le protocole SSIP qui permettra un vrai dialogue **dans les deux sens** avec la TV
 
+# domotisation version bonus: dahsboard affiché sur la TV
+
+L'écran OLED propose des noirs parfaits, on ne dinstingue pas un écran allumé affichant du noir d'un écran éteint.
+
+Le matin, quand je passe dans le salon avant de me rendre au travail, il devient facile de faire que la TV s'allume toute seule et affiche dans un coin quelques informations pratiques (météo, traffic routier / train, rendez-vous de la journée, rappels, etc...). Le tout sur un fond noir pour donner l'illusion que la TV est éteinte.
+
+C'est une sorte de 'version TV' de ce que proposent les mirroirs magiques:
+![exemple miroir magique](https://www.voiceinterconnect.de/files/public/inhalte/blog/Zauberspiegel_VIC.jpg)

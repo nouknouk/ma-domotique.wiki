@@ -9,7 +9,7 @@ Le coin TV est composé:
 La TV donne entière satisfaction tant quand à la qualité (excpetionnelle) de l'image que pour la restitution du son (caisson de basse intégré dans le pied de la TV).
 La Freebox Révolution dispose de la possibilité d'être contrôlée par le réseau au moyen de requêtes HTTP.
 
-## consommation de courant en veille !!!
+## attention à la consommation de courant en veille !!!
 
 - La TV a une consommation très contenue en veille normale (moins d'un Watt), **mais** quand on veut pouvoir la piloter (allumage, extinction) via le réseau, il faut activer le mode "démarrage à distance", et à partir de là, la TV consomme **près de 20 watts en veille !**
 

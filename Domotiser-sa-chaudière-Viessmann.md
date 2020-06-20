@@ -119,9 +119,9 @@ doc: https://github.com/openv/openv/wiki/Adressen
 
 ## objectif (à terme):
 
-Avoir des remontées d'informations telles-que l'illustration ci-après (forum Domoticz) ... mais à ma sauce, intégrées dans mon écosystème domotique.
+Avoir des remontées d'informations telles-que l'illustration ci-après (forum Bricozone) ... mais à ma sauce, intégrées dans mon écosystème domotique.
 
-![dashboard vitocontrol domoticz](http://daffyb2.free.fr/vito/VitoControl.png)
+![dashboard vitocontrol domoticz](https://www.bricozone.fr/data/attachment-files/2017/03/3549_e5d26b5c56a7b604139db18a6e13c16f.JPG)
 
 
 

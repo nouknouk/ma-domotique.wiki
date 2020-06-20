@@ -88,17 +88,15 @@ Le résultat est fonctionnel, mais il a plusieurs désavantages:
 
 - cela nécessite que la Freebox TV soit en veille 'non profonde' ; et cela induit donc une consommation de 15Watt 24h/24 supplémentaire
 
-- Les protocoles (TV et freebox) simulant l'appui sur des touches de la télécommande sont d'une fiabilité relative, car on n'a aucun retour sur les actions effectuées. 
+- Les protocoles (TV et freebox) simulant l'appui sur des touches de la télécommande sont d'une fiabilité relative, car on n'a aucun retour sur les actions effectuées. Par exemple, si on veut allumer la TV sur la chaine x de la Freebox, on ne sait pas si la TV est déjà allumée ou pas, si l'entrée TV est bien positionnée, si les touches ont bien été prises en compte, etc...
 
-Par exemple, si on veut allumer la TV sur la chaine x de la Freebox, on ne sait pas si la TV est déjà allumée ou pas, si l'entrée TV est bien positionnée, si les touches ont bien été prises en compte, etc...
+- Impossible de programmer le choix d'un niveau de volume en particulier: on peut 'monter' ou 'descendre' le son, mais le résultat final dépend du niveau de volume de départ.
 
-Impossible de programmer le choix d'un niveau de volume en particulier: on peut 'monter' ou 'descendre' le son, mais le résultat final dépend du niveau de volume de départ.
-
-Aucun retour des actions faites par les utilisateurs au moyen de la télécommande.
+- Aucun retour des actions faites par les utilisateurs au moyen de la télécommande.
 
 
 # domotisation version 2 (en cours)
 
 - Remplacement du protocole TV Sony IRCC-IP par le protocole SSIP qui permettra un vrai dialogue **dans les deux sens** avec la TV
 
-- Suppression du boitier Freebox TV (donc 15 Watts d'économie 24h/24) et remplacement par une simple antenne TNT
+- Suppression du boitier Freebox TV (donc 15 Watts d'économie 24h/24) et remplacement par une simple antenne TNT.

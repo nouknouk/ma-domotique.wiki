@@ -105,7 +105,7 @@ Le résultat est fonctionnel, mais il a plusieurs désavantages:
 
 - Remplacement du protocole TV Sony IRCC-IP par le protocole SSIP qui permettra un vrai dialogue **dans les deux sens** avec la TV
 
-# domotisation version bonus: dahsboard affiché sur la TV
+# bonus: dahsboard affiché sur la TV
 
 L'écran OLED propose des noirs parfaits, on ne dinstingue pas un écran allumé affichant du noir d'un écran éteint.
 

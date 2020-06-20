@@ -109,7 +109,10 @@ Le résultat est fonctionnel, mais il a plusieurs désavantages:
 
 L'écran OLED propose des noirs parfaits, on ne dinstingue pas un écran allumé affichant du noir d'un écran éteint.
 
-Le matin, quand je passe dans le salon avant de me rendre au travail, il devient facile de faire que la TV s'allume toute seule et affiche dans un coin quelques informations pratiques (météo, traffic routier / train, rendez-vous de la journée, rappels, etc...). Le tout sur un fond noir pour donner l'illusion que la TV est éteinte.
+Le matin, quand je passe dans le salon avant de me rendre au travail, il devient facile de faire que la TV s'allume toute seule et affiche dans un coin quelques informations pratiques (météo, traffic routier / train, rendez-vous de la journée, rappels, etc...). 
 
+Le tout sur un fond noir pour donner l'illusion que la TV est éteinte.
 C'est une sorte de 'version TV' de ce que proposent les mirroirs magiques:
+
+
 ![exemple miroir magique](https://www.voiceinterconnect.de/files/public/inhalte/blog/Zauberspiegel_VIC.jpg)

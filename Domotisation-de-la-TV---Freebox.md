@@ -68,12 +68,21 @@ documentation: https://pro-bravia.sony.net/develop/integrate/ssip/overview/index
 La Freebox Révolution propose une API REST (HTTP) permettant d'interagir à la fois avec le Freebox Serveur et aussi le boitier Freebox Player (TV).
 Une de ces APIs `http://hd1.freebox.fr/pub/remote_control` permet d'envoyer des séquences de touches de la télécommande.
 
-# itération 1
+## commandes vocales
+
+Comme pour d'autres scénarios de la maison, l'assistant Google Home Mini est configuré via IFTTT pour émettre une reqûete HTTP quand une phase commence par certain mots clefs: `allume ...`, `éteins ...`, `ouvre ...`, `ferme ...`.
+
+Le reste de la phrase est convertit en texte et transmis dans le corps de la reqûete que reçois mon écosystème.
+Un script décortique la phrase reçue et fait les actions correspondantes (`allume le salon`, `ouvre le volet de la cuisine`, ...)
+
+J'ai ajouté le mot clef `tv ...` dans IFTTT qui permet de recevoir les reqûetes correspondants et lancer des séquences à la TV (pou l'allumer) puis à la Freebox (allumage, choix de chaîne) en fonction de la phase reçue (exemple: `télévision, mets la chaîne france 2`)
+
+# domotisation version 1
 
 - La TV est allumée & éteinte grâve au protocole Sony IRCC-IP
 - L'allumage de la Freebox TV et son contrôle sont fait via l'API REST proposée par la Freebox
 
-### conclusion:
+### limites:
 
 Le résultat est fonctionnel, mais il a plusieurs désavantages:
 
@@ -88,7 +97,7 @@ Impossible de programmer le choix d'un niveau de volume en particulier: on peut 
 Aucun retour des actions faites par les utilisateurs au moyen de la télécommande.
 
 
-# itération 2 (en cours)
+# domotisation version 2 (en cours)
 
 - Remplacement du protocole TV Sony IRCC-IP par le protocole SSIP qui permettra un vrai dialogue **dans les deux sens** avec la TV
 

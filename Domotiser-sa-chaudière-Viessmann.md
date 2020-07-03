@@ -46,12 +46,9 @@ Le montage [présenté sur OpenV pour un ESP32](https://github.com/openv/openv/w
 
 J'ai finalement opté pour le circuit présenté sur [la page OpenV pour le Raspberry PI](https://github.com/openv/openv/wiki/Bauanleitung-RaspberryPi), parfaitement compatible avec l'ESP32.
 
-![montage ESP32 sur Viessmann](https://user-images.githubusercontent.com/4757213/86499600-67a29200-bd8c-11ea-94d9-539a2f57662c.jpg)
-
-
 Après un premier prototype, j'ai réalisé le petit circuit, que j'ai intégré dans un boitier fait sur mesure et imprimé en 3D.
 
-[!Montage de l'ESP32 dans boitier sur la chaudière](https://pbs.twimg.com/media/EcCBCXQXgAAaAu_?format=jpg&name=large)
+![montage ESP32 sur Viessmann](https://user-images.githubusercontent.com/4757213/86499600-67a29200-bd8c-11ea-94d9-539a2f57662c.jpg)
 
 ## Infos techniques:
 

@@ -9,6 +9,9 @@ Les chaudières Viessmann ont (parfois derrière un cache) deux LEDs 'classiques
 
 ![LEDs interface IR viessmann](https://raw.githubusercontent.com/wiki/openv/openv/files/optolink_hzg.jpg)
 
+
+L'encoche en forme de 'V' au milieu permet au chauffagiste de 'caler' son appareil bien en face des LEDs pour communiquer avec la chaudière.
+
 Au moyen d'un montage électronique simple, composé de deux LEDs infrarouges (éméteur/récepteur), on peut fabriquer un 'modem' qui permettra de dialoguer avec la chaudière (dans les deux sens).
 
 La liste des valeurs et commandes disponibles dépend de la chaudière, mais ça peut aller loin dans le détail (logique: c'est prévu pour les chauffagistes). Exemples:

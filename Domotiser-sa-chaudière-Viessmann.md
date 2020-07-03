@@ -25,29 +25,50 @@ La liste des valeurs et commandes disponibles dépend de la chaudière, mais ça
 - Risque de gel, 
 - etc...
 
-## documentation
+## L'objectif (à terme):
+
+- Pouvoir commander à distance la chaudière.
+- Avoir dans mon soft domotique des remontées d'informations telles-que l'illustration ci-après (forum Bricozone) ... mais à ma sauce, intégrées dans mon écosystème domotique.
+- A terme pouvoir supprimer complètement le panneau de contrôle de la chaudière situé l'entrée, et le remplacer par un écran tactile qui donnera accès au contrôle de la chaudière mais aussi plus largement à l'ensemble de la domotique de la maison.
+
+![dashboard vitocontrol domoticz](https://www.bricozone.fr/data/attachment-files/2017/03/3549_e5d26b5c56a7b604139db18a6e13c16f.JPG)
+
+## Ce que j'ai fait (pour le moment):
+
+Je suis parti sur un montage à base d'ESP32 qui sera lui-même relié en USB à mon serveur domotique.
+
+Le montage [présenté sur OpenV pour un ESP32](https://github.com/openv/openv/wiki/Bauanleitung-ESP32-Adafruit-Feather-Huzzah32-and-Proto-Wing) ne fonctionnait pas bien chez moi. J'ai finalement opté pour le circuit présenté sur [la page OpenV pour le Raspberry PI](https://github.com/openv/openv/wiki/Bauanleitung-RaspberryPi)
+
+![Exemple montage ESP32](https://raw.githubusercontent.com/wiki/openv/openv/files/RaspberryPiOptoLink.png)
+
+Après un premier prototype, j'ai réalisé le petit circuit, que j'ai intégré dans un boitier fait sur mesure et imprimé en 3D.
+
+[!Montage de l'ESP32 dans boitier sur la chaudière](https://pbs.twimg.com/media/EcCBCXQXgAAaAu_?format=jpg&name=large)
+
+## Infos techniques:
+
+https://github.com/openv/openv/wiki/Die-Optolink-Schnittstelle
+
+### documentation:
 - point de départ: Forum Domoticz: https://easydomoticz.com/forum/viewtopic.php?f=17&t=1955
 - infos techniques [openv Wiki](https://github.com/openv/openv/wiki) sur GitHub:
     * les différentes protocoles
     * les montages hardware
 
-## solutions hardware pour fabriquer le modem:
+### Les composants électroniques:
 
-Les LEDs infrarouges sont des modèles particuliers (longueur d'onde, ...).
+En plus de quelques résistances et transistors standards, la communication est assurée par deux LEDs infrarouges (une pour la réception, l'autre pour l'émission). Les LEDs infrarouges sont des modèles particuliers (longueur d'onde, ...).
 - SFH 309 FA pour le récepteur
-- SFH 487 **- 2** pour l'émetteur : **produit en fin de vie, difficilement trouvable ; semble pouvoir être remplacé par un Vishay TSHA4401**
+- SFH 487 **- 2** pour l'émetteur (trouvé sur eBay, mais produit en fin de vie, remplaçable par un Vishay TSHA4401 ?)
 
-https://github.com/openv/openv/wiki/Die-Optolink-Schnittstelle
-
-## le protocole
-
-[Différents protocoles](https://github.com/openv/openv/wiki/Protokolle) en fonction du modèle de chaudière: GW, KW1, KW2, 300.
-Le protocole dépend du modèle de chaudière.
-
-
-## les modèles de chaudières
+### les modèles de chaudières
 
 doc: https://github.com/openv/openv/wiki/Ger%C3%A4te
+
+[Différents protocoles](https://github.com/openv/openv/wiki/Protokolle) en fonction du modèle de chaudière: GW, KW1, KW2, 300. 
+Les adresses et le protocole diffèrent selon l'appareil.
+
+forme, contenu des trames, etc...: https://github.com/openv/openv/wiki/Protokolle
 
 Chaque famille de contrôle possède un ID d'appareil de deux octets. Dans de nombreux contrôleurs, cet ID de périphérique peut être interrogé à l'aide de l'adresse 0xf8.
 
@@ -58,12 +79,6 @@ Cet ID d'appareil étendu comprend généralement 4 octets à partir de l'adress
     Type d'appareil: 0xf8, 0xf9
     Révision matérielle: 0xfa
     Index logiciel: 0xfb
-
-Les adresses et le protocole diffèrent selon l'appareil.
-
-### les protcoles de communication série
-
-forme, contenu des trames, etc...: https://github.com/openv/openv/wiki/Protokolle
 
 ### Le protocole KW
 
@@ -113,26 +128,6 @@ Réglez le circuit de chauffage A1 en mode économie (V200KW2)
 Pour chaque protocole + modèle de chaudière, on a une liste des valeurs qu'on peut récupérer et des commandes qu'on peut exécuter.
 
 doc: https://github.com/openv/openv/wiki/Adressen
-
-## L'objectif (à terme):
-
-- Pouvoir commander à distance la chaudière.
-- Avoir dans mon soft domotique des remontées d'informations telles-que l'illustration ci-après (forum Bricozone) ... mais à ma sauce, intégrées dans mon écosystème domotique.
-- A terme pouvoir supprimer complètement le panneau de contrôle de la chaudière situé l'entrée, et le remplacer par un écran tactile qui donnera accès au contrôle de la chaudière mais aussi plus largement à l'ensemble de la domotique de la maison.
-
-![dashboard vitocontrol domoticz](https://www.bricozone.fr/data/attachment-files/2017/03/3549_e5d26b5c56a7b604139db18a6e13c16f.JPG)
-
-## Mes réalisations (pou le moment):
-
-Je suis parti sur un montage à base d'ESP32 qui sera lui-même relié en USB à mon serveur domotique.
-
-Le montage [présenté sur OpenV pour un ESP32](https://github.com/openv/openv/wiki/Bauanleitung-ESP32-Adafruit-Feather-Huzzah32-and-Proto-Wing) ne fonctionnait pas bien chez moi. J'ai finalement opté pour le circuit présenté sur [la page OpenV pour le Raspberry PI](https://github.com/openv/openv/wiki/Bauanleitung-RaspberryPi)
-
-![Exemple montage ESP32](https://raw.githubusercontent.com/wiki/openv/openv/files/RaspberryPiOptoLink.png)
-
-Après un premier prototype, j'ai réalisé le petit circuit, que j'ai intégré dans un boitier fait sur mesure et imprimé en 3D.
-
-[!Montage de l'ESP32 dans boitier sur la chaudière](https://pbs.twimg.com/media/EcCBCXQXgAAaAu_?format=jpg&name=large)
 
 
 

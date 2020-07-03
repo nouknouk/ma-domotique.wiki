@@ -4,8 +4,8 @@ Projet en cours d'étude.
 ## Le principe:
 
 Les chaudières Viessmann ont (parfois derrière un cache) deux LEDs 'classiques', qui contiennent également un émetteur et un récepteur infra-rouge. Ces deux LEDs IR sont une interface série permettant au chauffagiste de dialoguer avec la chaudière 
-- pour récupérer des informations (dont certaines vont dans le détail)
-- pour envoyer des ordres (régler la température, mode éco, mode 'party', etc...)
+- pour récupérer des informations
+- pour envoyer des ordres (régler la température, mode éco, etc...)
 
 ![LEDs interface IR viessmann](https://raw.githubusercontent.com/wiki/openv/openv/files/optolink_hzg.jpg)
 
@@ -38,9 +38,6 @@ Les LEDs infrarouges sont des modèles particuliers (longueur d'onde, ...).
 - SFH 487 **- 2** pour l'émetteur : **produit en fin de vie, difficilement trouvable ; semble pouvoir être remplacé par un Vishay TSHA4401**
 
 https://github.com/openv/openv/wiki/Die-Optolink-Schnittstelle
-
-Exemple pour un montage avec un ESP32:
-![Exemple montage ESP32](https://raw.githubusercontent.com/wiki/openv/openv/files/vito-esp32_Steckplatine.png)
 
 ## le protocole
 
@@ -117,11 +114,25 @@ Pour chaque protocole + modèle de chaudière, on a une liste des valeurs qu'on 
 
 doc: https://github.com/openv/openv/wiki/Adressen
 
-## objectif (à terme):
+## L'objectif (à terme):
 
-Avoir des remontées d'informations telles-que l'illustration ci-après (forum Bricozone) ... mais à ma sauce, intégrées dans mon écosystème domotique.
+- Pouvoir commander à distance la chaudière.
+- Avoir dans mon soft domotique des remontées d'informations telles-que l'illustration ci-après (forum Bricozone) ... mais à ma sauce, intégrées dans mon écosystème domotique.
+- A terme pouvoir supprimer complètement le panneau de contrôle de la chaudière situé l'entrée, et le remplacer par un écran tactile qui donnera accès au contrôle de la chaudière mais aussi plus largement à l'ensemble de la domotique de la maison.
 
 ![dashboard vitocontrol domoticz](https://www.bricozone.fr/data/attachment-files/2017/03/3549_e5d26b5c56a7b604139db18a6e13c16f.JPG)
+
+## Mes réalisations (pou le moment):
+
+Je suis parti sur un montage à base d'ESP32 qui sera lui-même relié en USB à mon serveur domotique.
+
+Le montage [présenté sur OpenV pour un ESP32](https://github.com/openv/openv/wiki/Bauanleitung-ESP32-Adafruit-Feather-Huzzah32-and-Proto-Wing) ne fonctionnait pas bien chez moi. J'ai finalement opté pour le circuit présenté sur [la page OpenV pour le Raspberry PI](https://github.com/openv/openv/wiki/Bauanleitung-RaspberryPi)
+
+![Exemple montage ESP32](https://raw.githubusercontent.com/wiki/openv/openv/files/RaspberryPiOptoLink.png)
+
+Après un premier prototype, j'ai réalisé le petit circuit, que j'ai intégré dans un boitier fait sur mesure et imprimé en 3D.
+
+[!Montage de l'ESP32 dans boitier sur la chaudière](https://pbs.twimg.com/media/EcCBCXQXgAAaAu_?format=jpg&name=large)
 
 
 

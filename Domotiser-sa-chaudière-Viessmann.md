@@ -40,7 +40,9 @@ La liste des valeurs et commandes disponibles dépend de la chaudière, mais ça
 
 Je suis parti sur un montage à base d'ESP32 qui sera lui-même relié en USB à mon serveur domotique.
 
-Le montage [présenté sur OpenV pour un ESP32](https://github.com/openv/openv/wiki/Bauanleitung-ESP32-Adafruit-Feather-Huzzah32-and-Proto-Wing) ne fonctionnait pas bien chez moi. J'ai finalement opté pour le circuit présenté sur [la page OpenV pour le Raspberry PI](https://github.com/openv/openv/wiki/Bauanleitung-RaspberryPi)
+Le montage [présenté sur OpenV pour un ESP32](https://github.com/openv/openv/wiki/Bauanleitung-ESP32-Adafruit-Feather-Huzzah32-and-Proto-Wing) ne fonctionnait pas bien chez moi ; l'absence de transistor entre les broches de l'ESP32 et les LEDs pousse le circuit dans ses retranchements, au delà de sa capacité normale, le rendant instable.
+
+J'ai finalement opté pour le circuit présenté sur [la page OpenV pour le Raspberry PI](https://github.com/openv/openv/wiki/Bauanleitung-RaspberryPi), parfaitement compatible avec l'ESP32.
 
 ![Exemple montage ESP32](https://raw.githubusercontent.com/wiki/openv/openv/files/RaspberryPiOptoLink.png)
 

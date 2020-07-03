@@ -34,6 +34,8 @@ La liste des valeurs et commandes disponibles dépend de la chaudière, mais ça
 - Avoir dans mon soft domotique des remontées d'informations telles-que l'illustration ci-après (forum Bricozone) ... mais à ma sauce, intégrées dans mon écosystème domotique.
 - A terme pouvoir supprimer complètement le panneau de contrôle de la chaudière situé l'entrée, et le remplacer par un écran tactile qui donnera accès au contrôle de la chaudière mais aussi plus largement à l'ensemble de la domotique de la maison.
 
+Exemple trouvé sur le forum Bricozone:
+
 ![dashboard vitocontrol domoticz](https://www.bricozone.fr/data/attachment-files/2017/03/3549_e5d26b5c56a7b604139db18a6e13c16f.JPG)
 
 ## Ce que j'ai fait (pour le moment):
@@ -44,7 +46,8 @@ Le montage [présenté sur OpenV pour un ESP32](https://github.com/openv/openv/w
 
 J'ai finalement opté pour le circuit présenté sur [la page OpenV pour le Raspberry PI](https://github.com/openv/openv/wiki/Bauanleitung-RaspberryPi), parfaitement compatible avec l'ESP32.
 
-![Exemple montage ESP32](https://raw.githubusercontent.com/wiki/openv/openv/files/RaspberryPiOptoLink.png)
+![montage ESP32 sur Viessmann](https://user-images.githubusercontent.com/4757213/86499600-67a29200-bd8c-11ea-94d9-539a2f57662c.jpg)
+
 
 Après un premier prototype, j'ai réalisé le petit circuit, que j'ai intégré dans un boitier fait sur mesure et imprimé en 3D.
 

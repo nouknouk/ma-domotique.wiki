@@ -30,6 +30,7 @@ La liste des valeurs et commandes disponibles dépend de la chaudière, mais ça
 - A terme,j'aimerais pouvoir remplacer complètement le panneau de contrôle de la chaudière d'origine par un écran tactile qui permettra de contrôler de la chaudière mais aussi plus largement l'ensemble de la domotique de la maison.
 
 Exemple (trouvé sur le forum Bricozone):
+
 ![viessmann_dashboard](https://user-images.githubusercontent.com/4757213/86509214-94839300-bde6-11ea-8b4f-295762922486.png)
 
 

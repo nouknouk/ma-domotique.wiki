@@ -40,17 +40,21 @@ Exemple (trouvé sur le forum Bricozone):
 
 ## Ce que j'ai fait (pour le moment):
 
+### Choix du micro-contrôlleur
+
 Il existe différents moyens de communiquer via une interface série: via un simple composant USB TTL, un Raspberry PI, un ESP8266, un ESP32, etc...
 
-- j'ai préféré un mini contrôleur à une simple interface USB TTL basique, car on peut y embarquer de la logique plus évoluée, rendant le montage potentiellement plus indépendant
-- question connectivité avec monserveur domotique, ma chaudière étant située à moins de deux mètres de l'armoire réseau, je privilégie une interface filaire plutôt que WiFi, que je considère plus stable. 
-- le raspbery pi est un bon choix, mais surdimensionné par rapport à mes besoins ; tant qu'à faire, mieux vaut un micro-contrôleurle plus simple et consommant le moins d'énergie possible.
+- j'ai préféré un mini contrôleur à une simple interface USB TTL basique, car on peut y embarquer de la logique plus évoluée, rendant le montage potentiellement plus autonome.
+- ma chaudière étant située à moins de deux mètres de l'armoire réseau, je privilégie une interface filaire plutôt que WiFi, que je considère plus stable. 
+- le raspbery pi est un bon choix, mais surdimensionné par rapport à mes besoins (petit boitier indépendant) ; tant qu'à faire, je préfère un micro-contrôleur plus simple, moins cher, et consommant moins d'énergie.
 
-J'ai donc opté pour un montage à base d'ESP32 qui sera lui-même relié en USB à mon serveur domotique. L'avantage de l'ESP32 par rapport à l'ESP8266 est qu'il propose en standard d'autres interfaces séries (en plus de la principale, où est connecté le micro-USB surles cartes de développement). Cela me permet d'avoir l'interface série qui sert de lien avec le serveur domotique, et une seconde interface série pour la communication (via les LEDs IR) avec la chaudière.
+J'ai donc opté pour un montage à base d'ESP32 qui sera lui-même relié en USB à mon serveur domotique. 
 
-### Le montage électronique:
+L'avantage de l'ESP32 par rapport à l'ESP8266 est qu'il expose plusieurs interfaces séries. Cela me permet d'avoir l'interface sérieprincipale qui sert de lien avec le serveur domotique, plus une seconde interface série pour la communication (via les LEDs IR) avec la chaudière.
 
-Le montage [présenté sur OpenV pour un ESP32](https://github.com/openv/openv/wiki/Bauanleitung-ESP32-Adafruit-Feather-Huzzah32-and-Proto-Wing) ne fonctionnait pas bien chez moi ; l'absence de transistor entre les broches de l'ESP32 et les LEDs pousse le circuit dans ses retranchements, au delà de sa capacité normale, le rendant instable.
+### Le circuit électronique:
+
+Le circuit [présenté sur OpenV pour un ESP32](https://github.com/openv/openv/wiki/Bauanleitung-ESP32-Adafruit-Feather-Huzzah32-and-Proto-Wing) ne fonctionnait pas bien chez moi ; l'absence de transistor entre les broches de l'ESP32 et les LEDs pousse le circuit dans ses retranchements, au delà de ses capacités normales, le rendant instable.
 
 J'ai finalement opté pour le circuit présenté sur [la page OpenV pour le Raspberry PI](https://github.com/openv/openv/wiki/Bauanleitung-RaspberryPi), parfaitement compatible avec l'ESP32.
 

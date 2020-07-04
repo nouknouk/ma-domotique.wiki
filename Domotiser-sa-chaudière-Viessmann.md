@@ -3,14 +3,12 @@ Projet en cours d'étude.
 
 ## Le principe:
 
-Les chaudières Viessmann ont (parfois derrière un cache) deux LEDs 'classiques', qui contiennent également un émetteur et un récepteur infra-rouge. Ces deux LEDs IR sont une interface série permettant au chauffagiste de dialoguer avec la chaudière 
+Les chaudières Viessmann ont (parfois derrière un cache) deux LEDs 'classiques' qui entourent une encoche en forme de 'V'; elles contiennent également un émetteur et un récepteur infra-rouge. Ces deux LEDs IR sont une interface série permettant au chauffagiste de dialoguer avec la chaudière:
 - pour récupérer des informations
 - pour envoyer des ordres (régler la température, mode éco, etc...)
+- l'encoche en forme de 'V' au milieu permet au chauffagiste de 'caler' son appareil bien en face des LEDs pour communiquer avec la chaudière.
 
 ![LEDs interface IR viessmann](https://raw.githubusercontent.com/wiki/openv/openv/files/optolink_hzg.jpg)
-
-
-L'encoche en forme de 'V' au milieu permet au chauffagiste de 'caler' son appareil bien en face des LEDs pour communiquer avec la chaudière.
 
 Au moyen d'un montage électronique simple, composé de deux LEDs infrarouges (éméteur/récepteur), on peut fabriquer un 'modem' qui permettra de dialoguer avec la chaudière (dans les deux sens).
 

@@ -14,7 +14,7 @@ L'encoche en forme de 'V' au milieu permet au chauffagiste de 'caler' son appare
 
 Au moyen d'un montage électronique simple, composé de deux LEDs infrarouges (éméteur/récepteur), on peut fabriquer un 'modem' qui permettra de dialoguer avec la chaudière (dans les deux sens).
 
-La liste des valeurs et commandes disponibles dépend de la chaudière, mais ça peut aller loin dans le détail (logique: c'est prévu pour les chauffagistes). Exemples:
+La liste des valeurs et commandes disponibles dépend de la chaudière, mais ça peut aller loin dans le détail (c'est prévu à l'origine pour les chauffagistes). Exemples:
 
 - Température extérieure, chaudière, du réservoir de stockage, de départ, de retour, des gaz d'échappement, ...
 - Niveau actuel, performance actuelle, Panne du brûleur, Le brûleur démarre
@@ -28,11 +28,11 @@ La liste des valeurs et commandes disponibles dépend de la chaudière, mais ça
 - Risque de gel, 
 - etc...
 
-## L'objectif (à terme):
+## Mon objectif:
 
 - Pouvoir commander à distance la chaudière.
 - Avoir dans mon soft domotique des remontées d'informations telles-que l'illustration ci-après (forum Bricozone) ... mais à ma sauce, intégrées dans mon écosystème domotique.
-- A terme pouvoir supprimer complètement le panneau de contrôle de la chaudière situé l'entrée, et le remplacer par un écran tactile qui donnera accès au contrôle de la chaudière mais aussi plus largement à l'ensemble de la domotique de la maison.
+- A terme,j'aimerais pouvoir remplacer complètement le panneau de contrôle de la chaudière d'origine par un écran tactile qui permettra de contrôler de la chaudière mais aussi plus largement l'ensemble de la domotique de la maison.
 
 Exemple trouvé sur le forum Bricozone:
 
@@ -40,7 +40,15 @@ Exemple trouvé sur le forum Bricozone:
 
 ## Ce que j'ai fait (pour le moment):
 
-Je suis parti sur un montage à base d'ESP32 qui sera lui-même relié en USB à mon serveur domotique.
+Il existe différents moyens de communiquer via une interface série: via un simple composant USB TTL, un Raspberry PI, un ESP8266, un ESP32, etc...
+
+- j'ai préféré un mini contrôleur à une simple interface USB TTL basique, car on peut y embarquer de la logique plus évoluée, rendant le montage potentiellement plus indépendant
+- question connectivité avec monserveur domotique, ma chaudière étant située à moins de deux mètres de l'armoire réseau, je privilégie une interface filaire plutôt que WiFi, que je considère plus stable. 
+- le raspbery pi est un bon choix, mais surdimensionné par rapport à mes besoins ; tant qu'à faire, mieux vaut un micro-contrôleurle plus simple et consommant le moins d'énergie possible.
+
+J'ai donc opté pour un montage à base d'ESP32 qui sera lui-même relié en USB à mon serveur domotique. L'avantage de l'ESP32 par rapport à l'ESP8266 est qu'il propose en standard d'autres interfaces séries (en plus de la principale, où est connecté le micro-USB surles cartes de développement). Cela me permet d'avoir l'interface série qui sert de lien avec le serveur domotique, et une seconde interface série pour la communication (via les LEDs IR) avec la chaudière.
+
+### Le montage électronique:
 
 Le montage [présenté sur OpenV pour un ESP32](https://github.com/openv/openv/wiki/Bauanleitung-ESP32-Adafruit-Feather-Huzzah32-and-Proto-Wing) ne fonctionnait pas bien chez moi ; l'absence de transistor entre les broches de l'ESP32 et les LEDs pousse le circuit dans ses retranchements, au delà de sa capacité normale, le rendant instable.
 
@@ -49,6 +57,13 @@ J'ai finalement opté pour le circuit présenté sur [la page OpenV pour le Rasp
 Après un premier prototype, j'ai réalisé le petit circuit, que j'ai intégré dans un boitier fait sur mesure et imprimé en 3D.
 
 ![montage ESP32 sur Viessmann](https://user-images.githubusercontent.com/4757213/86499600-67a29200-bd8c-11ea-94d9-539a2f57662c.jpg)
+
+
+### la partie logicielle:
+
+Pour le moment, j'ai juste une ébauche de communication qui m'a permis de valider le bon fonctionnement du circuit électronique ; à terme je développerai mon propre 'driver' qui s'intégrera au mieux avec mon soft domotique personnel, domonode.
+
+Pour ceux qui sont intéressés par un montage capable de s'intégrer dans une solution domotique 'classique', je conseille de jeter un oeil au projet GitHub [bertmelis/VitoWiFi](https://github.com/bertmelis/VitoWiFi), prévu pour un ESP8266, ESP32 et qui permet de communiquer en WiFi de façon standardisée, grâce au protocole MQTT.
 
 ## Infos techniques:
 

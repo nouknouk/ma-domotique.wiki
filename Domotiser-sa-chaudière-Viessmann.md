@@ -1,6 +1,3 @@
-
-Projet en cours d'étude.
-
 ## Le principe:
 
 Les chaudières Viessmann ont (parfois derrière un cache) deux LEDs 'classiques' qui entourent une encoche en forme de 'V'; elles contiennent également un émetteur et un récepteur infra-rouge. Ces deux LEDs IR sont une interface série permettant au chauffagiste de dialoguer avec la chaudière:
